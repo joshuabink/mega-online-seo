@@ -3088,6 +3088,141 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Wat houdt WordPress onderhoud in: updates, back-ups, beveiliging en controle. Wat er misgaat als niemand het doet, wat je zelf kunt en wanneer uitbesteden zin heeft.",
   },
+  {
+    slug: "offerteformulier-website",
+    naam: "Vragen in een offerteformulier",
+    vraag: "Welke vragen stel je in een offerteformulier op je website?",
+    pijler: "Branche",
+    icoon: "list",
+    branche: "Bedrijven met offerteaanvragen",
+    teaser:
+      "Een offerteformulier dat alles vraagt levert minder aanvragen op. Welke vragen erin horen, welke later kunnen en hoe je kwalificeert zonder af te schrikken.",
+    antwoord:
+      "Alleen de vragen die je nodig hebt om de volgende stap te zetten: wie het is, hoe je hem bereikt, wat voor klus het is en waar. Alles wat je ook in het eerste gesprek kunt vragen hoort niet in het formulier, want elk extra veld is een moment waarop een twijfelaar afhaakt.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-01",
+    gewijzigd: "2026-12-01",
+    cta: "scan",
+    eindKop: "Wil je weten waar aanvragen op jouw formulier afhaken?",
+    eindLead:
+      "Beantwoord vier korte vragen. MegaOnline kijkt persoonlijk naar je website en je aanvraagroute en laat zien waar het weglekt. Wil je eerst meer weten over de opzet, lees dan hoe je [meer offerteaanvragen via je website](/branches/offerteaanvragen) haalt.",
+    secties: [
+      {
+        kop: "Een offerteformulier is het begin van een gesprek, geen intake",
+        accent: "geen intake",
+        alineas: [
+          "De meeste offerteformulieren zijn geschreven vanuit de werkvoorbereiding. Wat moet de calculator weten om een prijs te maken? Afmetingen, bouwjaar, gewenste startdatum, budget, bijzonderheden. Al die vragen kloppen. Alleen stel je ze op het verkeerde moment.",
+          "Iemand die je formulier opent, twijfelt nog. Hij vergelijkt je met twee of drie anderen en wil vooral weten of je hem kunt helpen en wat het ongeveer gaat kosten. Een formulier dat dan als een intakegesprek begint, vraagt een beslissing die hij nog niet genomen heeft. Hij moet opmeten, opzoeken of gokken. Dat stelt hij uit. Uitstellen op een website betekent meestal: niet meer terugkomen.",
+          "Zie het formulier daarom als de eerste stap van een gesprek. Het doel is niet om alles te weten, het doel is om terug te kunnen bellen met iets zinnigs. Wat je daarna nog nodig hebt vraag je in dat gesprek, of in een tweede stap die pas komt als iemand al heeft aangevraagd.",
+        ],
+      },
+      {
+        kop: "Nodig, handig en later: drie soorten vragen",
+        accent: "drie soorten vragen",
+        alineas: [
+          "Leg elk veld in je huidige formulier naast deze drie bakjes. Het helpt om het letterlijk op papier te doen.",
+        ],
+        punten: [
+          {
+            titel: "Nodig: zonder dit kun je niets",
+            tekst:
+              "Naam, telefoonnummer of e-mailadres en een korte omschrijving van wat iemand zoekt. Meer heb je niet nodig om contact op te nemen. Vraag één manier van contact verplicht, niet allebei.",
+          },
+          {
+            titel: "Handig: dit helpt jou en kost de bezoeker niets",
+            tekst:
+              "Vragen die iemand zonder nadenken beantwoordt, zoals de soort klus als keuze uit een paar knoppen of de postcode om je werkgebied te checken. Deze vragen kwalificeren al, zonder dat iemand iets hoeft op te zoeken.",
+          },
+          {
+            titel: "Later: dit vraag je pas in het gesprek",
+            tekst:
+              "Alles wat meten, zoeken of rekenen kost: afmetingen, bouwjaar, exact budget, tekeningen. Ook de vraag hoe iemand je gevonden heeft hoort hier. Die is handig voor jou, alleen niet voor de bezoeker.",
+          },
+        ],
+        daarna: [
+          "Wat na deze oefening in het formulier overblijft, is vaak de helft van wat er nu staat. Dat voelt als minder informatie. In de praktijk krijg je een aanvraag die compleet genoeg is om te bellen, van iemand die anders was afgehaakt.",
+        ],
+      },
+      {
+        kop: "Zo ziet dat eruit bij een installatiebedrijf",
+        accent: "bij een installatiebedrijf",
+        alineas: [
+          "Neem een installatiebedrijf dat warmtepompen plaatst. Het formulier op de site vraagt naam, bedrijfsnaam, adres, postcode, plaats, telefoonnummer, e-mailadres, type woning, bouwjaar, woonoppervlakte, huidige verwarming, gewenste startdatum en een opmerkingenveld. Dertien velden, waarvan de meeste verplicht.",
+          "Voor de werkvoorbereiding is dat een fijne lijst. Voor een huiseigenaar die op zondagavond op zijn telefoon zit te vergelijken, is het een muur. Hij weet het bouwjaar niet precies, de oppervlakte moet hij opzoeken en een startdatum heeft hij nog niet, want hij weet nog niet eens of het kan.",
+          "Dezelfde aanvraag kan ook zo: wat wil je laten doen (vier knoppen), je postcode, je naam en je telefoonnummer. Daaronder één zin: binnen een werkdag word je teruggebeld voor een eerste inschatting. Het installatiebedrijf weet dan nog steeds of de klus past en of het adres in het werkgebied ligt. Bouwjaar en oppervlakte komen aan bod in het telefoongesprek van vijf minuten dat toch al gepland stond.",
+        ],
+      },
+      {
+        kop: "Kwalificeren zonder af te schrikken",
+        accent: "zonder af te schrikken",
+        alineas: [
+          "De angst achter lange formulieren is begrijpelijk: je wilt geen tijd verliezen aan aanvragen die nooit iets worden. Kwalificeren mag ook, alleen met vragen die de bezoeker helpen in plaats van werk kosten. Zo werkt ook het formulier dat MegaOnline bouwt voor [meer offerteaanvragen via je website](/branches/offerteaanvragen).",
+          "Werkgebied check je met een postcode, niet met een volledig adres. Het soort klus vraag je met knoppen in plaats van een leeg tekstvak. Budget vraag je, als je het echt wilt weten, met een paar bandbreedtes en een optie nog onbekend. Wie dat ziet, snapt dat je eerlijk wilt zijn over wat haalbaar is.",
+          "Moet je toch veel weten, verdeel het dan over stappen. Eerst de makkelijke vragen, dan pas de lastigere. Wie de eerste stap heeft gezet, maakt vaker de rest af dan iemand die alles in één keer voor zich ziet. Belangrijk: zorg dat de eerste stap al als aanvraag binnenkomt, zodat je ook kunt bellen als iemand halverwege stopt.",
+          "Het beste filter staat trouwens niet in het formulier maar erboven. Een vanafprijs, een duidelijke omschrijving van wat je wel en niet doet en je werkgebied op de pagina houden de verkeerde aanvragen weg voordat iemand begint te typen. Daarover gaat ook het stuk over [vertrouwen wekken op een zakelijke website](/kennisbank/vertrouwen-wekken-zakelijke-website).",
+        ],
+      },
+      {
+        kop: "Wat er rond het formulier staat, telt net zo zwaar",
+        accent: "rond het formulier",
+        alineas: [
+          "Een kort formulier haalt niets uit als de bezoeker niet weet wat er na het versturen gebeurt. Zet direct boven of onder de knop wanneer en hoe je reageert. Een belofte die je nakomt werkt beter dan een snelle belofte die je niet haalt.",
+          "Test het formulier op je telefoon. Opent bij het telefoonnummer het cijfertoetsenbord? Springt de pagina weg bij het typen? Is de knop te vinden zonder te scrollen langs een lange tekst? Het grootste deel van je bezoek komt op een telefoon binnen, dus daar moet het werken.",
+          "Kijk ten slotte of de aanvraag ook echt aankomt. Een formulier dat stil faalt, of in een spammap belandt, ziet er van buiten precies zo uit als een formulier waar niemand op reageert. Stuur jezelf elke maand een testaanvraag. Minder vragen is daarnaast ook netjes richting de privacywet: de AVG vraagt al dat je niet meer persoonsgegevens verzamelt dan je nodig hebt.",
+          "Wil je breder kijken waarom er te weinig binnenkomt, lees dan [waarom je website geen aanvragen oplevert](/kennisbank/website-levert-geen-aanvragen-op). Het formulier is één van de zes plekken waar het weglekt. Wil je het hele traject van bezoek naar aanvraag laten nalopen, dan is dat precies waar [website optimalisatie](/diensten/website-optimalisatie) over gaat.",
+        ],
+      },
+    ],
+    doen: [
+      "Print je offerteformulier en zet achter elk veld nodig, handig of later.",
+      "Haal elk veld uit de categorie later weg en vraag het voortaan aan de telefoon.",
+      "Vervang het lege tekstvak voor het soort klus door drie of vier keuzeknoppen.",
+      "Zet onder de verstuurknop één zin over wanneer en hoe je reageert.",
+      "Verstuur een testaanvraag vanaf je telefoon en kijk of hij binnen een minuut in je mailbox staat.",
+    ],
+    faq: [
+      {
+        q: "Hoeveel velden mag een offerteformulier hebben?",
+        a: "Er is geen vast getal dat voor elke branche klopt. Vraag alleen wat je nodig hebt om contact op te nemen en de klus grof in te schatten. Bij de meeste dienstverleners komt dat neer op vier of vijf velden. Alles wat meten of opzoeken kost, past beter in het eerste gesprek.",
+      },
+      {
+        q: "Moet je naar het budget vragen in een offerteformulier?",
+        a: "Alleen als je het echt gebruikt om te bepalen of je de aanvraag oppakt. Vraag het dan met een paar bandbreedtes en een optie nog onbekend. Een leeg veld waarin iemand een bedrag moet typen schrikt af, want niemand wil als eerste een getal noemen.",
+      },
+      {
+        q: "Is een formulier in stappen beter dan één lang formulier?",
+        a: "Als je echt veel moet weten wel. Begin met de makkelijke vragen en laat de lastige later komen. Zorg wel dat de eerste stap al als aanvraag binnenkomt, zodat je ook iemand kunt bellen die halverwege stopt.",
+      },
+      {
+        q: "Hoe voorkom je aanvragen van buiten je werkgebied?",
+        a: "Zet je werkgebied zichtbaar op de pagina en vraag in het formulier naar de postcode. Dan zie je meteen of een aanvraag past en weet de bezoeker al voor het versturen of je in zijn regio werkt.",
+      },
+      {
+        q: "Waarom komen er geen aanvragen binnen terwijl het formulier werkt?",
+        a: "Soms werkt het formulier minder goed dan het lijkt. Aanvragen kunnen in een spammap belanden of niet worden verstuurd zonder dat iemand het merkt. Stuur jezelf daarom regelmatig een testaanvraag. Komt die goed binnen, dan ligt het vaker aan wat er op de pagina boven het formulier staat.",
+      },
+    ],
+    links: [
+      {
+        to: "/branches/offerteaanvragen",
+        label: "Meer offerteaanvragen via je website",
+        tekst: "Een aanvraagformulier dat kwalificeert in plaats van afschrikt.",
+      },
+      {
+        to: "/diensten/website-optimalisatie",
+        label: "Website optimalisatie",
+        tekst: "Meer aanvragen halen uit de website die je al hebt, zonder opnieuw te beginnen.",
+      },
+      {
+        to: "/kennisbank/website-levert-geen-aanvragen-op",
+        label: "Waarom je website geen aanvragen oplevert",
+        tekst: "De zes plekken waar het weglekt en hoe je in een uur vindt welke het bij jou is.",
+      },
+    ],
+    metaTitle: "Welke vragen in een offerteformulier? | MegaOnline",
+    metaDescription:
+      "Welke vragen horen in een offerteformulier op je website en welke stel je beter aan de telefoon? Zo kwalificeer je aanvragen zonder bezoekers af te schrikken.",
+  },
 ];
 
 /**
