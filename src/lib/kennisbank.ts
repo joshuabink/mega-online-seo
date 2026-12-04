@@ -3223,6 +3223,137 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Welke vragen horen in een offerteformulier op je website en welke stel je beter aan de telefoon? Zo kwalificeer je aanvragen zonder bezoekers af te schrikken.",
   },
+  {
+    slug: "website-maken-met-ai",
+    naam: "Website maken met AI",
+    vraag: "Kun je je website met AI laten maken?",
+    pijler: "Techniek",
+    icoon: "layout-template",
+    branche: "Algemeen",
+    teaser:
+      "Een AI-bouwer zet in een middag een site neer die er verzorgd uitziet. Of hij aanvragen oplevert, hangt af van wat erin staat.",
+    antwoord:
+      "Ja, een AI-websitebouwer zet in korte tijd een nette site neer met pagina's, teksten en beeld. Wat AI niet levert is wat een bezoeker overtuigt om aan te vragen: jouw prijzen, jouw werk, jouw werkwijze en iemand die de site daarna bijhoudt.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-04",
+    gewijzigd: "2026-12-04",
+    cta: "scan",
+    eindKop: "Wil je weten wat jouw situatie nodig heeft?",
+    eindLead:
+      "Beantwoord vier korte vragen. MegaOnline kijkt persoonlijk naar je huidige website en laat zien wat er nodig is om er aanvragen uit te halen, met of zonder AI.",
+    secties: [
+      {
+        kop: "Wat een AI-websitebouwer wel goed doet",
+        accent: "wel goed doet",
+        alineas: [
+          "Een AI-websitebouwer vraagt wat voor bedrijf je hebt en maakt op basis daarvan een eerste versie: een opbouw met pagina's, een kleurstelling, teksten en afbeeldingen. Waar je vroeger weken op een eerste ontwerp wachtte, staat er nu binnen een uur iets dat er verzorgd uitziet.",
+          "Voor een starter die nog niets heeft of voor een tijdelijke pagina is dat een prima begin. Het dwingt je ook na te denken over wat er op je site moet staan. En wie een website laat maken bij een webbouwer, krijgt daar inmiddels vaak ook AI in het proces: voor een eerste opzet, voor code of om sneller teksten te schrijven. AI is dus geen alternatief voor een webbouwer. Het is gereedschap dat beide kanten gebruiken.",
+        ],
+      },
+      {
+        kop: "Waar het misgaat: de inhoud is van iedereen",
+        accent: "van iedereen",
+        alineas: [
+          "Een AI-bouwer kent jouw bedrijf niet. Hij schrijft wat over een bedrijf zoals het jouwe meestal waar is. Daardoor lijken de teksten op die van elke concurrent die dezelfde tool gebruikt: vakmanschap, persoonlijke aandacht, kwaliteit voor een eerlijke prijs. Dat klinkt prima en zegt niets.",
+          "Neem een installatiebedrijf dat met AI in een avond een nieuwe site neerzet. Hij ziet er strak uit, met een foto van een monteur, drie diensten in blokken en een contactformulier. Alleen is de foto niet van een eigen monteur. Nergens staat in welke regio het bedrijf werkt. Er staan geen richtprijzen, geen projecten en geen naam van wie er terugbelt. Een bezoeker die drie installateurs vergelijkt, ziet niets waardoor hij juist hier een offerte aanvraagt.",
+          "Dat is het eigenlijke probleem. Bezoekers vragen aan bij een bedrijf dat ze vertrouwen. Vertrouwen komt van dingen die alleen jij kunt laten zien: echte foto's, echte projecten, een duidelijke prijsindicatie, een gezicht en een werkwijze. Een AI-bouwer maakt daar een plek voor. Vullen moet je zelf.",
+        ],
+      },
+      {
+        kop: "Vindbaar worden gaat niet vanzelf",
+        accent: "niet vanzelf",
+        alineas: [
+          "Een site met AI bouwen betekent niet dat Google hem vindt. Google kijkt of een pagina een vraag beter beantwoordt dan de rest. Algemene teksten die op duizend andere sites ook staan, voegen weinig toe. Wie gevonden wil worden op wat klanten in de regio echt typen, heeft pagina's nodig per dienst en per vraag, met inhoud die alleen van jou kan komen.",
+          "Daaronder zit techniek: paginatitels, een logische opbouw van koppen, snelheid op een telefoon en een sitemap. Sommige bouwers regelen daar veel van goed, andere minder. Controleer het in Google Search Console zodra de site live staat. Hetzelfde geldt voor AI-zoekmachines, want die halen hun antwoorden uit dezelfde soort heldere, specifieke inhoud. Meer daarover lees je bij [gevonden worden in ChatGPT](/kennisbank/gevonden-worden-in-chatgpt).",
+        ],
+      },
+      {
+        kop: "AI-bouwer, WordPress of een statische site",
+        accent: "WordPress",
+        alineas: [
+          "Naast de vraag wie de teksten schrijft, is er de vraag waar je site op draait. Dat bepaalt wie hem later kan aanpassen en wat het kost om over te stappen.",
+        ],
+        punten: [
+          {
+            titel: "Een AI-websitebouwer",
+            tekst:
+              "Een platform waarop bouwen en hosting samen zitten. Snel en overzichtelijk. Je zit wel vast aan wat dat platform kan. Verhuizen naar iets anders betekent meestal opnieuw bouwen.",
+          },
+          {
+            titel: "WordPress",
+            tekst:
+              "Een CMS: software waarmee je zelf pagina's en teksten beheert, bij een hostingpartij naar keuze. Veel sites draaien erop, dus er zijn veel uitbreidingen en veel mensen die ermee kunnen werken. Het vraagt wel [wordpress onderhoud](/diensten/wordpress-optimalisatie): updates, back-ups en een controle of alles daarna nog werkt.",
+          },
+          {
+            titel: "Een statische of AI-geschreven site",
+            tekst:
+              "Een site die als losse bestanden wordt opgebouwd, steeds vaker met hulp van AI geschreven. Snel en zonder plugins om bij te houden. Aanpassen gaat via de code, dus je hebt iemand nodig die daarmee overweg kan of een beheeromgeving die erbij is gebouwd.",
+          },
+        ],
+        daarna: [
+          "Geen van de drie is altijd beter. De vraag is wat je na de livegang zelf wilt doen en wie je belt als er iets niet werkt.",
+        ],
+      },
+      {
+        kop: "Wanneer AI genoeg is en wanneer niet",
+        accent: "genoeg",
+        alineas: [
+          "Ben je net gestart, heb je nog weinig aanvragen nodig en wil je vooral online staan, dan is een AI-bouwer een redelijke eerste stap. Vervang dan wel alle voorbeeldteksten door je eigen verhaal, je eigen foto's en je eigen prijzen.",
+          "Leeft je bedrijf van aanvragen of boekingen, dan telt iets anders. Dan moet de site bezoekers van een zoekopdracht naar een aanvraag brengen. Dan hoort hij te passen bij je agenda of je offerteproces. En dan moet iemand elke maand kijken waar bezoekers afhaken. Wat dat vraagt voordat er gebouwd wordt, staat in het [plan van aanpak voor een nieuwe website](/kennisbank/plan-van-aanpak-nieuwe-website).",
+          "Zo kijkt MegaOnline ook naar [website maken met AI](/diensten/conversie-website). AI helpt bij een eerste opzet en bij sneller bouwen. Het verschil zit in wat ervoor en erna gebeurt: het gesprek over wie je klanten zijn, de inhoud die alleen jij hebt en het bijsturen na de livegang.",
+        ],
+      },
+    ],
+    doen: [
+      "Schrijf in drie zinnen op waarom een klant bij jou koopt en niet bij de concurrent. Staat dat nergens op je site, dan is dat het eerste dat erbij moet.",
+      "Leg je site naast die van twee concurrenten en streep elke zin door die ook op hun site had kunnen staan.",
+      "Vervang elke stockfoto door een eigen foto van je werk, je team of je locatie, ook als die met een telefoon is gemaakt.",
+      "Zet minstens een prijsindicatie of een voorbeeld van wat een gemiddelde opdracht kost op je site.",
+      "Vraag aan wie je site bouwt, of aan het platform, hoe je later verhuist als je iets anders wilt en wie je belt als het formulier niet werkt.",
+    ],
+    faq: [
+      {
+        q: "Kan Google zien dat een website met AI is gemaakt?",
+        a: "Daar draait het niet om. Google beoordeelt of een pagina bezoekers helpt, niet met welk gereedschap hij is gemaakt. Algemene teksten die nergens van andere sites verschillen, scoren alleen zelden goed, of ze nu door AI of door een mens zijn geschreven.",
+      },
+      {
+        q: "Kun je een AI-website later verhuizen naar WordPress?",
+        a: "Meestal niet met één klik. Teksten en beeld kun je overzetten, de opbouw en vormgeving bouw je opnieuw. Houd daar rekening mee als je verwacht dat je site met je bedrijf mee moet groeien.",
+      },
+      {
+        q: "Is een AI-websitebouwer geschikt voor een bedrijf dat van aanvragen leeft?",
+        a: "Als start kan het, zolang je de inhoud zelf invult met je prijzen, je werk en je werkwijze. Zodra aanvragen het doel zijn, wil je ook zien waar bezoekers afhaken en de site daarop bijsturen. Dat doet geen bouwer voor je.",
+      },
+      {
+        q: "Wat is het verschil tussen een CMS en een websitebouwer?",
+        a: "Een CMS zoals WordPress is software waarmee je je site beheert en die je bij een hostingpartij naar keuze laat draaien. Een websitebouwer is een platform waarop bouwen en hosting samen zitten. Het eerste geeft meer vrijheid en vraagt meer onderhoud. Het tweede is eenvoudiger en minder flexibel.",
+      },
+      {
+        q: "Gebruikt een webbouwer zelf ook AI?",
+        a: "Steeds vaker, voor een eerste opzet, voor code en voor teksten. Vraag daarom niet of iemand AI gebruikt. Vraag wat er gebeurt voordat er gebouwd wordt en wie de site na de livegang bijhoudt.",
+      },
+    ],
+    links: [
+      {
+        to: "/diensten/conversie-website",
+        label: "Conversie website laten maken",
+        tekst: "Een website die begint bij je klanten en gebouwd is om aanvragen op te leveren.",
+      },
+      {
+        to: "/diensten/wordpress-optimalisatie",
+        label: "WordPress onderhoud en optimalisatie",
+        tekst: "Een snellere, veilige WordPress-site met een backend die logisch werkt.",
+      },
+      {
+        to: "/kennisbank/plan-van-aanpak-nieuwe-website",
+        label: "Plan van aanpak voor een nieuwe website",
+        tekst: "Wat je vastlegt voordat er gebouwd wordt, zodat de site doet wat hij moet doen.",
+      },
+    ],
+    metaTitle: "Kun je je website met AI laten maken? | MegaOnline",
+    metaDescription:
+      "Website maken met AI: wat een AI-websitebouwer goed doet, waar het misgaat met inhoud, vertrouwen en vindbaarheid en wanneer het genoeg is voor je bedrijf.",
+  },
 ];
 
 /**
