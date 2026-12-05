@@ -50,11 +50,14 @@ const ROUTE_FILES = {
   "/diensten/conversie-website": "src/routes/diensten/conversie-website.tsx",
   "/diensten/google-ads": "src/routes/diensten/google-ads.tsx",
   "/diensten/integraties": "src/routes/diensten/integraties.tsx",
+  "/diensten/online-boeken": "src/routes/diensten/online-boeken.tsx",
   "/diensten/seo": "src/routes/diensten/seo.tsx",
   "/diensten/starter-website": "src/routes/diensten/starter-website.tsx",
   "/diensten/website-optimalisatie": "src/routes/diensten/website-optimalisatie.tsx",
   "/diensten/website-redesign": "src/routes/diensten/website-redesign.tsx",
   "/diensten/werken-bij-websites": "src/routes/diensten/werken-bij-websites.tsx",
+  "/diensten/wordpress-maatwerk": "src/routes/diensten/wordpress-maatwerk/index.tsx",
+  "/diensten/wordpress-optimalisatie": "src/routes/diensten/wordpress-optimalisatie.tsx",
   "/gratis-websitescan": "src/routes/gratis-websitescan.tsx",
   "/joshua-bink": "src/routes/joshua-bink.tsx",
   "/kennisbank": "src/routes/kennisbank/index.tsx",
@@ -171,6 +174,9 @@ function fileFor(pathname) {
   if (ROUTE_FILES[pathname]) return ROUTE_FILES[pathname];
   if (pathname.startsWith("/werken-bij/")) return "src/routes/werken-bij/$slug.tsx";
   if (pathname.startsWith("/concepten/")) return "src/routes/concepten/$slug.tsx";
+  if (pathname.startsWith("/diensten/wordpress-maatwerk/")) {
+    return "src/routes/diensten/wordpress-maatwerk/$slug.tsx";
+  }
   return null;
 }
 

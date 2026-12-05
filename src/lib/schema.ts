@@ -22,6 +22,7 @@
 
 import { AUTEUR } from "./auteur";
 import { artikelBySlug, artikelenNieuwsteEerst, type Artikel } from "./kennisbank";
+import { MAATWERK, MAATWERK_PAD, maatwerkPad } from "./maatwerk";
 import { SCAN_FAQ } from "./scan";
 import { GELDIG_TOT, GEPLAATST_OP, VOORWAARDEN, vacatureBySlug, type Vacature } from "./vacatures";
 
@@ -250,6 +251,8 @@ const CRUMB_LABEL: Record<string, string> = {
   "/diensten/website-redesign": "Website Redesign",
   "/diensten/wordpress-optimalisatie": "WordPress Optimalisatie",
   "/diensten/werken-bij-websites": "Werken-bij Websites",
+  [MAATWERK_PAD]: "WordPress maatwerk",
+  ...Object.fromEntries(MAATWERK.map((f) => [maatwerkPad(f.slug), f.naam])),
   "/gratis-websitescan": "Gratis website scan",
   "/joshua-bink": "Joshua Bink",
   "/kennisbank": "Kennisbank",
@@ -265,6 +268,7 @@ const CRUMB_LABEL: Record<string, string> = {
  * en de huidige pagina, zonder item naar /#diensten of naar een 404.
  */
 const CRUMB_PARENT: { prefix: string; name: string; item: string }[] = [
+  { prefix: `${MAATWERK_PAD}/`, name: "WordPress maatwerk", item: `${SITE_URL}${MAATWERK_PAD}` },
   { prefix: "/concepten/", name: "Concepten", item: `${SITE_URL}/concepten` },
   { prefix: "/kennisbank/", name: "Kennisbank", item: `${SITE_URL}/kennisbank` },
   { prefix: "/veelgestelde-vragen", name: "Kennisbank", item: `${SITE_URL}/kennisbank` },
@@ -325,6 +329,13 @@ const SERVICES: Record<
     name: "Werken-bij Websites",
     serviceType: "Recruitmentwebsites",
   },
+  [MAATWERK_PAD]: {
+    name: "WordPress maatwerk",
+    serviceType: "Maatwerkfuncties en maatwerk websites in WordPress",
+  },
+  ...Object.fromEntries(
+    MAATWERK.map((f) => [maatwerkPad(f.slug), { name: f.naam, serviceType: f.serviceType }]),
+  ),
 };
 
 export type PageSchemaInput = {

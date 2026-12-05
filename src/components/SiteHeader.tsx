@@ -251,6 +251,15 @@ export function SiteHeader({ light = false }: { light?: boolean }) {
                     <span className="mlink__sub">Meer en betere sollicitaties</span>
                   </span>
                 </Link>
+                <Link className="mlink" to="/diensten/wordpress-maatwerk">
+                  <span className="mlink__ico">
+                    <Icon name="code-2" />
+                  </span>
+                  <span className="mlink__txt">
+                    <span className="mlink__name">WordPress maatwerk</span>
+                    <span className="mlink__sub">Klantportaal, verhuur, occasions en meer</span>
+                  </span>
+                </Link>
               </div>
 
               <div className="mcol mcol--plain">
@@ -618,6 +627,12 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
                 <Icon name="users" />
               </span>
               Werken-bij Website
+            </Link>
+            <Link className="macc__link" to="/diensten/wordpress-maatwerk" onClick={onClose}>
+              <span className="mlink__ico">
+                <Icon name="code-2" />
+              </span>
+              WordPress maatwerk
             </Link>
             <Link className="macc__link" to="/diensten/seo" onClick={onClose}>
               <span className="mlink__ico">

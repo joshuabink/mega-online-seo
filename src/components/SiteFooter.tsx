@@ -14,6 +14,7 @@ const DIENSTEN = [
   ['/diensten/google-ads', 'Google Ads'],
   ['/diensten/integraties', 'Koppelingen en automatiseringen'],
   ['/diensten/online-boeken', 'Online boeken en reserveren'],
+  ['/diensten/wordpress-maatwerk', 'WordPress maatwerk'],
 ] as const
 
 const BRANCHES = [

@@ -42,6 +42,8 @@ import { Route as KennisbankIndexRouteImport } from './routes/kennisbank/index'
 import { Route as KennisbankSlugRouteImport } from './routes/kennisbank/$slug'
 import { Route as WerkenBijIndexRouteImport } from './routes/werken-bij/index'
 import { Route as WerkenBijSlugRouteImport } from './routes/werken-bij/$slug'
+import { Route as DienstenWordpressMaatwerkIndexRouteImport } from './routes/diensten/wordpress-maatwerk/index'
+import { Route as DienstenWordpressMaatwerkSlugRouteImport } from './routes/diensten/wordpress-maatwerk/$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -215,6 +217,18 @@ const WerkenBijSlugRoute = WerkenBijSlugRouteImport.update({
   path: '/werken-bij/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DienstenWordpressMaatwerkIndexRoute =
+  DienstenWordpressMaatwerkIndexRouteImport.update({
+    id: '/diensten/wordpress-maatwerk/',
+    path: '/diensten/wordpress-maatwerk/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const DienstenWordpressMaatwerkSlugRoute =
+  DienstenWordpressMaatwerkSlugRouteImport.update({
+    id: '/diensten/wordpress-maatwerk/$slug',
+    path: '/diensten/wordpress-maatwerk/$slug',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -250,6 +264,8 @@ export interface FileRoutesByFullPath {
   '/concepten/': typeof ConceptenIndexRoute
   '/kennisbank/': typeof KennisbankIndexRoute
   '/werken-bij/': typeof WerkenBijIndexRoute
+  '/diensten/wordpress-maatwerk/$slug': typeof DienstenWordpressMaatwerkSlugRoute
+  '/diensten/wordpress-maatwerk/': typeof DienstenWordpressMaatwerkIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -285,6 +301,8 @@ export interface FileRoutesByTo {
   '/concepten': typeof ConceptenIndexRoute
   '/kennisbank': typeof KennisbankIndexRoute
   '/werken-bij': typeof WerkenBijIndexRoute
+  '/diensten/wordpress-maatwerk/$slug': typeof DienstenWordpressMaatwerkSlugRoute
+  '/diensten/wordpress-maatwerk': typeof DienstenWordpressMaatwerkIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -321,6 +339,8 @@ export interface FileRoutesById {
   '/concepten/': typeof ConceptenIndexRoute
   '/kennisbank/': typeof KennisbankIndexRoute
   '/werken-bij/': typeof WerkenBijIndexRoute
+  '/diensten/wordpress-maatwerk/$slug': typeof DienstenWordpressMaatwerkSlugRoute
+  '/diensten/wordpress-maatwerk/': typeof DienstenWordpressMaatwerkIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -358,6 +378,8 @@ export interface FileRouteTypes {
     | '/concepten/'
     | '/kennisbank/'
     | '/werken-bij/'
+    | '/diensten/wordpress-maatwerk/$slug'
+    | '/diensten/wordpress-maatwerk/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -393,6 +415,8 @@ export interface FileRouteTypes {
     | '/concepten'
     | '/kennisbank'
     | '/werken-bij'
+    | '/diensten/wordpress-maatwerk/$slug'
+    | '/diensten/wordpress-maatwerk'
   id:
     | '__root__'
     | '/'
@@ -428,6 +452,8 @@ export interface FileRouteTypes {
     | '/concepten/'
     | '/kennisbank/'
     | '/werken-bij/'
+    | '/diensten/wordpress-maatwerk/$slug'
+    | '/diensten/wordpress-maatwerk/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -464,6 +490,8 @@ export interface RootRouteChildren {
   ConceptenIndexRoute: typeof ConceptenIndexRoute
   KennisbankIndexRoute: typeof KennisbankIndexRoute
   WerkenBijIndexRoute: typeof WerkenBijIndexRoute
+  DienstenWordpressMaatwerkSlugRoute: typeof DienstenWordpressMaatwerkSlugRoute
+  DienstenWordpressMaatwerkIndexRoute: typeof DienstenWordpressMaatwerkIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -699,6 +727,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WerkenBijSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/diensten/wordpress-maatwerk/': {
+      id: '/diensten/wordpress-maatwerk/'
+      path: '/diensten/wordpress-maatwerk'
+      fullPath: '/diensten/wordpress-maatwerk/'
+      preLoaderRoute: typeof DienstenWordpressMaatwerkIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/diensten/wordpress-maatwerk/$slug': {
+      id: '/diensten/wordpress-maatwerk/$slug'
+      path: '/diensten/wordpress-maatwerk/$slug'
+      fullPath: '/diensten/wordpress-maatwerk/$slug'
+      preLoaderRoute: typeof DienstenWordpressMaatwerkSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -736,6 +778,8 @@ const rootRouteChildren: RootRouteChildren = {
   ConceptenIndexRoute: ConceptenIndexRoute,
   KennisbankIndexRoute: KennisbankIndexRoute,
   WerkenBijIndexRoute: WerkenBijIndexRoute,
+  DienstenWordpressMaatwerkSlugRoute: DienstenWordpressMaatwerkSlugRoute,
+  DienstenWordpressMaatwerkIndexRoute: DienstenWordpressMaatwerkIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
