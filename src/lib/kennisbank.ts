@@ -3354,6 +3354,149 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Website maken met AI: wat een AI-websitebouwer goed doet, waar het misgaat met inhoud, vertrouwen en vindbaarheid en wanneer het genoeg is voor je bedrijf.",
   },
+  {
+    slug: "wat-moet-er-op-de-website-van-een-installatiebedrijf",
+    naam: "Website van een installatiebedrijf",
+    vraag: "Wat moet er op de website van een installatiebedrijf staan?",
+    pijler: "Branche",
+    icoon: "wrench",
+    branche: "Zakelijke dienstverleners",
+    teaser:
+      "Je bezoeker legt je site naast een klusplatform waar reviews, werkgebied en prijzen in één oogopslag staan. Zo wint je eigen site die vergelijking.",
+    antwoord:
+      "Per dienst een eigen pagina met een prijsindicatie, je werkgebied met plaatsnamen, foto's van eigen werk en een aanvraag die op een telefoon in een minuut lukt. Een huiseigenaar wil binnen een paar seconden weten of je dit doet, of je bij hem langskomt, wat het ongeveer kost en of hij je kan vertrouwen.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-08",
+    gewijzigd: "2026-12-08",
+    cta: "scan",
+    eindKop: "Wil je weten waar aanvragen op jouw site weglekken?",
+    eindLead:
+      "Beantwoord vier korte vragen. MegaOnline kijkt persoonlijk naar je website en laat zien welke vragen van een huiseigenaar nog onbeantwoord blijven voordat hij een offerte aanvraagt.",
+    secties: [
+      {
+        kop: "Je concurrent is niet alleen de installateur verderop",
+        accent: "niet alleen",
+        alineas: [
+          "Wie in Google zoekt naar een installateur, ziet naast bedrijven ook klusplatforms. Daar staan reviews, een werkgebied en vaak een prijsindicatie in één oogopslag. Een huiseigenaar met drie tabbladen open legt jouw site naast zo'n platform. Niet naast de site van je collega.",
+          "Een platform rekent een vergoeding per aanvraag of een abonnement. Een aanvraag via je eigen website komt rechtstreeks bij jou binnen, zonder tussenpersoon. Dat lukt alleen als je eigen site dezelfde vragen net zo snel beantwoordt als het platform.",
+          "Dat is precies waar veel installateurs vastlopen. Het vakmanschap is er, de site oogt als een visitekaartje. Op de pagina over een [website voor installatiebedrijven en andere dienstverleners](/branches/dienstverleners) staat wat er nodig is om een bezoeker over de streep te trekken.",
+        ],
+      },
+      {
+        kop: "Een voorbeeld: de warmtepomp die op de homepage verloren ging",
+        accent: "op de homepage",
+        alineas: [
+          "Een huiseigenaar zoekt 's avonds op zijn telefoon naar een warmtepomp laten installeren in zijn woonplaats. Hij komt op de homepage van een installatiebedrijf. Bovenaan staat dat het bedrijf specialist is in installatietechniek. Daaronder een rij diensten: cv, sanitair, airco, warmtepompen, zonnepanelen. Geen prijs, geen werkgebied en een contactformulier met elf velden.",
+          "Hij weet na een minuut nog steeds niet of dit bedrijf in zijn dorp komt, welke typen warmtepomp het plaatst en of het om een paar duizend euro gaat of om veel meer. Hij gaat terug naar Google en vraagt via een platform drie offertes aan.",
+          "Het bedrijf had de klus prima kunnen doen. Het verloor hem op de homepage, voordat er één woord met de klant gewisseld was. Dat zie je nergens terug, want een bezoeker die afhaakt laat geen bericht achter.",
+        ],
+      },
+      {
+        kop: "Zes dingen die op de site van een installateur horen",
+        accent: "zes dingen",
+        alineas: [
+          "Geen lijst met tips, maar de vragen die een huiseigenaar zich in stilte stelt. Elk punt beantwoordt er een.",
+        ],
+        punten: [
+          {
+            titel: "1. Per dienst een eigen pagina",
+            tekst:
+              "Niemand zoekt op installatietechniek. Iemand zoekt op een warmtepomp, een nieuwe cv-ketel of airco in de slaapkamer. Een eigen pagina per dienst kan op die zoekvraag gevonden worden en beantwoordt wat bij die dienst hoort: welke typen je plaatst, wat de woning nodig heeft en hoe lang het werk duurt. Hoe dat in Google werkt lees je bij [vindbaarheid in Google](/diensten/seo).",
+          },
+          {
+            titel: "2. Je werkgebied met plaatsnamen",
+            tekst:
+              "Regio Utrecht zegt weinig tegen iemand uit een dorp aan de rand ervan. Noem de plaatsen waar je komt. Het beantwoordt de eerste vraag van elke bezoeker en het helpt bij zoekopdrachten met een plaatsnaam erin.",
+          },
+          {
+            titel: "3. Een prijsindicatie per dienst",
+            tekst:
+              "Een vanafprijs of bandbreedte, met wat erin zit en wat de prijs hoger maakt. Kan er subsidie gelden, zeg dat dan en verwijs naar de officiële regeling zonder bedragen te beloven. Waarom een prijs de goede aanvragen juist aantrekt staat in [moet je je prijzen op je website zetten](/kennisbank/prijzen-op-website-verhuurbedrijf).",
+          },
+          {
+            titel: "4. Bewijs dat je het kunt",
+            tekst:
+              "Foto's van eigen installaties, de merken die je plaatst, certificeringen en erkenningen die in jouw vak iets betekenen en reviews met voornaam en plaats. Meer daarover in [vertrouwen wekken op een zakelijke website](/kennisbank/vertrouwen-wekken-zakelijke-website).",
+          },
+          {
+            titel: "5. Storingen los van offertes",
+            tekst:
+              "Iemand met een kapotte cv-ketel in januari wil geen formulier invullen, hij wil bellen. Zet je storingsnummer en je bereikbaarheid apart in beeld, los van de offerteaanvraag. Doe je geen storingen, zeg dat dan ook. Het scheelt telefoontjes die nergens toe leiden.",
+          },
+          {
+            titel: "6. Een aanvraag die in een minuut lukt",
+            tekst:
+              "Vraag alleen wat je nodig hebt om terug te bellen of een afspraak te plannen. Laat iemand een foto meesturen van de huidige ketel of meterkast: dat scheelt een rit. Welke vragen wel en niet werken staat in [vragen in een offerteformulier](/kennisbank/offerteformulier-website).",
+          },
+        ],
+      },
+      {
+        kop: "Wat er verplicht op je website moet staan",
+        accent: "verplicht",
+        alineas: [
+          "Naast wat een klant wil zien, is er ook wat de wet vraagt. Volgens het Ondernemersplein van de overheid vermeld je altijd de naam waaronder je bij de KVK staat ingeschreven, je bezoekadres (tenzij je dat in het Handelsregister hebt laten afschermen), een e-mailadres en een telefoonnummer. Verkoop je via de website producten of diensten, dan noem je ook je KVK-nummer en btw-nummer.",
+          "Verwerk je persoonsgegevens via een aanvraagformulier, dan hoort er een privacyverklaring bij. Gebruik je algemene voorwaarden, zorg dan dat ze makkelijk te vinden zijn. Veel installateurs zetten hun KVK-nummer en btw-nummer gewoon in de footer van elke pagina. Dat is de veilige keuze. Twijfel je over wat er in jouw situatie geldt, kijk dan op het Ondernemersplein of vraag het een jurist.",
+        ],
+      },
+      {
+        kop: "Hoe MegaOnline dit aanpakt",
+        accent: "aanpakt",
+        alineas: [
+          "MegaOnline begint bij een installateur niet met het ontwerp, maar met twee vragen: welke klussen wil je meer hebben en waar willen je monteurs naartoe rijden. Daar volgen de dienstpagina's en het werkgebied uit. Pas daarna komt de vormgeving.",
+          "Zo ontstaat een [conversiegerichte website](/diensten/conversie-website) die de vragen van een huiseigenaar beantwoordt in de volgorde waarin hij ze stelt. Heb je al een site die er goed uitziet maar weinig aanvragen oplevert, dan is het vaak genoeg om die volgorde op je bestaande pagina's recht te zetten.",
+        ],
+      },
+    ],
+    doen: [
+      "Zoek op je telefoon naar je belangrijkste dienst met je eigen woonplaats erbij en kijk wie er boven je staat, platforms meegerekend.",
+      "Schrijf per dienst de drie vragen op die klanten aan de telefoon het vaakst stellen en kijk of het antwoord op je site staat.",
+      "Zet de plaatsen waar je komt met naam op je site.",
+      "Maak bij je volgende drie klussen een foto van het resultaat en vraag de klant om een review met voornaam en plaats.",
+      "Vul je eigen aanvraagformulier in op je telefoon en tel de velden die je niet nodig hebt om terug te bellen.",
+    ],
+    faq: [
+      {
+        q: "Heb je als installateur een eigen website nodig als je via klusplatforms werkt?",
+        a: "Ja. Een platform levert aanvragen tegen een vergoeding, maar een klant die je daar vindt, zoekt je bedrijfsnaam vaak nog even op voordat hij tekent. Wat hij dan op je eigen site ziet, weegt mee in zijn keuze. Een eigen site die zelf aanvragen oplevert, maakt je bovendien minder afhankelijk van die vergoeding.",
+      },
+      {
+        q: "Moet je voor elke plaats in je werkgebied een aparte pagina maken?",
+        a: "Alleen als je over die plaats iets eigens te zeggen hebt, zoals projecten die je er deed of een vestiging. Pagina's die alleen in de plaatsnaam van elkaar verschillen voegen voor een bezoeker niets toe. Google ziet pagina's die alleen bestaan om op zoekwoorden gevonden te worden als iets wat het tegengaat. Een duidelijke lijst met plaatsen op je dienstpagina's is meestal de betere start.",
+      },
+      {
+        q: "Moet je prijzen noemen als elke klus anders is?",
+        a: "Een vanafprijs of bandbreedte werkt ook als elke klus anders is. Zet erbij wat erin zit en wat de prijs hoger maakt, zoals het type woning of extra leidingwerk. Zo weet een bezoeker of hij in de buurt zit en komen er minder aanvragen binnen die op de prijs stuklopen.",
+      },
+      {
+        q: "Welke bedrijfsgegevens moeten verplicht op de website van een installatiebedrijf?",
+        a: "Volgens het Ondernemersplein: de naam waaronder je bij de KVK staat ingeschreven, je bezoekadres (tenzij afgeschermd), een e-mailadres en een telefoonnummer. Verkoop je via de site producten of diensten, dan ook je KVK-nummer en btw-nummer. Bij een aanvraagformulier hoort een privacyverklaring. Bij twijfel over jouw situatie vraag je het een jurist.",
+      },
+      {
+        q: "Hoe voorkom je dat storingsmeldingen tussen de offerteaanvragen belanden?",
+        a: "Geef ze een eigen plek: een storingsnummer bovenaan de pagina en op je contactpagina, met de tijden waarop je bereikbaar bent. Zet je offerteaanvraag daar los van. Zo belt iemand met een storing direct en blijft je formulier voor nieuw werk.",
+      },
+    ],
+    links: [
+      {
+        to: "/branches/dienstverleners",
+        label: "Website voor dienstverleners",
+        tekst: "Wat een site voor installateurs en andere dienstverleners nodig heeft om een offerteaanvraag los te maken.",
+      },
+      {
+        to: "/diensten/conversie-website",
+        label: "Conversiegerichte website laten maken",
+        tekst: "Een site die de vragen van je klant beantwoordt in de volgorde waarin hij ze stelt.",
+      },
+      {
+        to: "/kennisbank/offerteformulier-website",
+        label: "Vragen in een offerteformulier",
+        tekst: "Welke vragen je wel en niet stelt als je goede aanvragen wilt.",
+      },
+    ],
+    metaTitle: "Website installatiebedrijf: wat moet erop? | MegaOnline",
+    metaDescription:
+      "Wat moet er op de website van een installatiebedrijf staan? Dienstpagina's, werkgebied, prijsindicatie, bewijs, een storingsnummer en wat wettelijk verplicht is.",
+  },
 ];
 
 /**
