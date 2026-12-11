@@ -3497,6 +3497,135 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Wat moet er op de website van een installatiebedrijf staan? Dienstpagina's, werkgebied, prijsindicatie, bewijs, een storingsnummer en wat wettelijk verplicht is.",
   },
+  {
+    slug: "wordpress-seo",
+    naam: "WordPress-website vindbaar in Google",
+    vraag: "Hoe wordt je WordPress-website gevonden in Google?",
+    pijler: "Techniek",
+    icoon: "search-check",
+    branche: "Algemeen",
+    teaser:
+      "WordPress regelt de basis voor Google netjes. Of je gevonden wordt, hangt af van een paar instellingen en van wat er op je pagina's staat.",
+    antwoord:
+      "WordPress zorgt zelf voor een nette basis: leesbare adressen, een sitemap en pagina's die Google kan lezen. Gevonden worden lukt pas als drie instellingen goed staan en elke belangrijke dienst een eigen pagina heeft die de vraag van je klant beter beantwoordt dan die van je concurrent.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-11",
+    gewijzigd: "2026-12-11",
+    cta: "scan",
+    eindKop: "Wil je zien waar het op jouw WordPress-site weglekt?",
+    eindLead:
+      "Beantwoord vier korte vragen. MegaOnline kijkt persoonlijk naar je WordPress-site en laat zien welke instellingen en pagina's tussen jou en een aanvraag uit Google in staan.",
+    secties: [
+      {
+        kop: "Wat WordPress zelf al voor je regelt",
+        accent: "zelf al",
+        alineas: [
+          "WordPress is software waarmee je je website beheert. Een groot deel van wat Google nodig heeft om een site te lezen, zit er standaard in. Pagina's krijgen een titel uit de kop die je zelf invult. Elke pagina kan een leesbaar adres krijgen. En WordPress maakt zelf een sitemap: een lijst van al je pagina's die je aan Google kunt geven, te vinden op je eigen domein met /wp-sitemap.xml erachter.",
+          "Daarom hoor je vaak dat WordPress goed is voor SEO. Dat klopt voor de basis. Alleen is de basis bij elke WordPress-site hetzelfde, ook bij die van je concurrent. Wat het verschil maakt, zit in twee dingen: een paar instellingen die na de bouw vaak verkeerd blijven staan en de inhoud van je pagina's. Wat SEO in het algemeen is en hoe Google kiest, lees je in [wat is SEO](/kennisbank/wat-is-seo).",
+        ],
+      },
+      {
+        kop: "Drie instellingen die vaak verkeerd staan",
+        accent: "verkeerd staan",
+        alineas: [
+          "Je hoeft geen techneut te zijn om deze te controleren. Ze staan alle drie onder Instellingen in het beheer van je site.",
+        ],
+        punten: [
+          {
+            titel: "1. Zichtbaarheid voor zoekmachines",
+            tekst:
+              "Onder Instellingen en dan Lezen staat een vinkje om zoekmachines te vragen je site niet op te nemen. Bouwers zetten het aan zolang een site in aanbouw is. Blijft het na de livegang staan, dan zet WordPress in elke pagina een verzoek aan Google om hem over te slaan. De site werkt gewoon, dus niemand merkt het.",
+          },
+          {
+            titel: "2. Leesbare adressen",
+            tekst:
+              "Onder Instellingen en dan Permalinks kies je hoe de adressen van je pagina's eruitzien. De eenvoudigste vorm is een nummer, zoals ?p=123. Een adres met de naam van de pagina erin, zoals /warmtepomp-laten-plaatsen, zegt een bezoeker en Google meteen waar de pagina over gaat. Verander je dit op een site die al lang live staat, laat dan de oude adressen doorsturen naar de nieuwe.",
+          },
+          {
+            titel: "3. De sitemap bij Google",
+            tekst:
+              "Een sitemap helpt alleen als Google hem kent. Meld hem aan in Google Search Console, de gratis omgeving van Google waarin je ziet op welke zoekopdrachten je site verschijnt. Daar zie je ook welke pagina's Google heeft opgenomen en welke niet, met de reden erbij.",
+          },
+        ],
+      },
+      {
+        kop: "Een voorbeeld: de nieuwe site die niemand vond",
+        accent: "niemand vond",
+        alineas: [
+          "Neem een schildersbedrijf dat een nieuwe WordPress-site laat bouwen. Tijdens de bouw staat het vinkje voor zoekmachines aan, zodat Google geen halve pagina's oppikt. De site gaat live, ziet er goed uit en het bedrijf deelt hem trots op social media.",
+          "Na twee maanden is het stil. Wie de bedrijfsnaam googelt, vindt alleen de vermelding op een bedrijvengids. De bouwer heeft het vinkje laten staan. Elke pagina vraagt Google netjes om hem over te slaan. Dat verzoek is in een minuut weggehaald, maar de twee maanden waarin klanten in de regio naar een schilder zochten zijn voorbij.",
+          "Het punt is niet dat iemand een fout maakte. Het punt is dat niemand keek. Een site die stil verkeerd staat, laat geen foutmelding zien. Je ziet het alleen als je in Google Search Console kijkt of er vertoningen binnenkomen. Daarom hoort zo'n controle bij [wordpress onderhoud](/diensten/wordpress-optimalisatie), net als updates en back-ups. Wat dat onderhoud verder inhoudt, staat in [WordPress-onderhoud: wat houdt het in](/kennisbank/wordpress-onderhoud).",
+        ],
+      },
+      {
+        kop: "Een SEO-plugin schrijft geen inhoud",
+        accent: "geen inhoud",
+        alineas: [
+          "Voor WordPress bestaan bekende SEO-plugins. Ze geven je per pagina een veld voor de titel en de korte omschrijving die Google onder je link toont. Ze helpen bij een nette sitemap en geven seintjes als een pagina te kort is of een titel ontbreekt. Dat is handig. Veel eigenaren zien een groen bolletje en denken dat de pagina daarmee klaar is.",
+          "Zo werkt Google niet. Google kijkt of een pagina de vraag van de zoeker beantwoordt. En of hij dat beter doet dan de pagina's die er al staan. Een plugin kan je herinneren aan een titel. Hij weet niet in welke plaatsen je werkt, wat een klus ongeveer kost of welke vraag een klant aan de telefoon altijd stelt. Dat moet op de pagina staan, in jouw woorden.",
+          "Daar zit het grootste verschil tussen WordPress-sites die gevonden worden en sites die dat niet doen. Een homepage met een rij diensten in blokken kan niet op elke dienst gevonden worden. Een eigen pagina per dienst, met een titel die zegt wat iemand intypt en een antwoord op zijn vragen, wel.",
+        ],
+      },
+      {
+        kop: "Wat dit betekent voor je aanvragen",
+        accent: "aanvragen",
+        alineas: [
+          "Vindbaar zijn is geen doel op zich. Een pagina die bovenaan staat maar niet zegt wat iemand moet doen, levert bezoekers op en geen aanvragen. Zet daarom op elke dienstpagina een duidelijke volgende stap: bellen, een offerte aanvragen of een afspraak plannen.",
+          "Kijk ook in Google Search Console naar het verschil tussen vertoningen en klikken. Verschijnt een pagina vaak maar klikt bijna niemand, dan ligt het meestal aan de titel en de omschrijving. Dat is een kleine aanpassing met een directe invloed op hoeveel mensen je site bezoeken vanuit Google.",
+          "MegaOnline kijkt bij [wordpress seo](/diensten/seo) in die volgorde: eerst of Google je site mag en kan lezen, dan welke vragen je klanten stellen en welke pagina daar het antwoord op geeft. Pas daarna komt techniek zoals snelheid. Zo gaat de tijd naar wat het meeste aanvragen oplevert.",
+        ],
+      },
+    ],
+    doen: [
+      "Open in het beheer van je site Instellingen en dan Lezen en controleer of het vinkje om zoekmachines te ontmoedigen uit staat.",
+      "Kijk onder Instellingen en dan Permalinks of je adressen de naam van de pagina bevatten in plaats van een nummer.",
+      "Typ je domein met /wp-sitemap.xml erachter in je browser en kijk of je een lijst met je pagina's ziet.",
+      "Meld je site aan bij Google Search Console en zoek de pagina met de meeste vertoningen en de minste klikken.",
+      "Schrijf je drie belangrijkste diensten op en controleer of elk een eigen pagina heeft met een titel die zegt wat een klant intypt.",
+    ],
+    faq: [
+      {
+        q: "Is WordPress goed voor SEO?",
+        a: "WordPress geeft een nette basis: leesbare adressen, een sitemap en pagina's die Google kan lezen. Dat is bij elke WordPress-site hetzelfde, dus het geeft je geen voorsprong op een concurrent met dezelfde software. Die voorsprong komt uit de inhoud van je pagina's en uit instellingen die goed staan.",
+      },
+      {
+        q: "Heb je een SEO-plugin nodig voor WordPress?",
+        a: "Het is handig, want je krijgt per pagina een eigen veld voor de titel en de omschrijving in Google. Nodig om gevonden te worden is het niet. Een plugin controleert of velden zijn ingevuld, niet of je pagina de vraag van een klant beantwoordt.",
+      },
+      {
+        q: "Waarom staat je WordPress-site niet in Google?",
+        a: "Kijk eerst onder Instellingen en dan Lezen of zoekmachines worden ontmoedigd. Staat dat goed, kijk dan in Google Search Console of je pagina's zijn opgenomen en welke reden Google geeft als dat niet zo is. Een nieuwe site heeft vaak ook gewoon tijd nodig voordat Google hem oppikt.",
+      },
+      {
+        q: "Hoe lang duurt het voordat een WordPress-site in Google staat?",
+        a: "Dat verschilt per site en is niet te beloven. Een aangemelde sitemap en links vanaf andere sites helpen Google om pagina's sneller te vinden. In Google Search Console kun je volgen wanneer pagina's worden opgenomen.",
+      },
+      {
+        q: "Wat is het verschil tussen de sitemap en Google Search Console?",
+        a: "De sitemap is een lijst van je pagina's die WordPress zelf maakt. Google Search Console is de omgeving van Google waarin je die lijst aanmeldt en ziet wat Google ermee doet: welke pagina's zijn opgenomen, op welke zoekopdrachten ze verschijnen en hoe vaak erop wordt geklikt.",
+      },
+    ],
+    links: [
+      {
+        to: "/diensten/seo",
+        label: "WordPress SEO en vindbaarheid",
+        tekst: "Gevonden worden op de zoekopdrachten die bij jouw diensten en regio horen.",
+      },
+      {
+        to: "/diensten/wordpress-optimalisatie",
+        label: "WordPress onderhoud en optimalisatie",
+        tekst: "Een snellere, veilige WordPress-site waarvan iemand bijhoudt of alles nog goed staat.",
+      },
+      {
+        to: "/kennisbank/wat-is-seo",
+        label: "Wat is SEO",
+        tekst: "Hoe Google kiest welke pagina bovenaan komt en wat jij daaraan kunt doen.",
+      },
+    ],
+    metaTitle: "Hoe wordt je WordPress-site gevonden in Google? | MegaOnline",
+    metaDescription:
+      "WordPress SEO: wat WordPress zelf regelt, drie instellingen die vaak verkeerd staan en waarom een SEO-plugin geen inhoud schrijft voor je pagina's.",
+  },
 ];
 
 /**
