@@ -3626,6 +3626,152 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "WordPress SEO: wat WordPress zelf regelt, drie instellingen die vaak verkeerd staan en waarom een SEO-plugin geen inhoud schrijft voor je pagina's.",
   },
+  {
+    slug: "wat-moet-er-op-een-website-voor-starters",
+    naam: "Website voor starters",
+    vraag: "Wat moet er op een website voor starters staan?",
+    pijler: "Zo werkt het echt",
+    icoon: "sprout",
+    branche: "Startende ondernemers",
+    teaser:
+      "Als starter heb je nog geen reviews of klantverhalen. Je site moet dat gat vullen met duidelijkheid in plaats van met grote woorden.",
+    antwoord:
+      "Op een website voor starters moet vooral staan wat je doet, voor wie, wat het ongeveer kost en wie je bent. Vier of vijf pagina's zijn genoeg: wat bij starters meestal ontbreekt is geen pagina maar bewijs. Dat lever je zonder klantverhalen op een andere manier.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-15",
+    gewijzigd: "2026-12-15",
+    cta: "scan",
+    eindKop: "Wil je weten wat jouw website als starter echt nodig heeft?",
+    eindLead:
+      "Heb je al een site, beantwoord dan vier korte vragen. MegaOnline kijkt persoonlijk naar je website en laat zien wat een bezoeker mist voordat hij contact opneemt. Begin je nog vanaf nul, lees dan eerst wat er bij een [Starter Website](/diensten/starter-website) komt kijken.",
+    secties: [
+      {
+        kop: "Het probleem van een starter: nog geen bewijs",
+        accent: "nog geen bewijs",
+        alineas: [
+          "Een bezoeker beslist snel of hij je vertrouwt. Een gevestigd bedrijf leunt daarbij op reviews, klantverhalen en jaren ervaring. Een starter heeft dat allemaal nog niet. De meeste startersites vullen dat gat met woorden als kwaliteit, passie en maatwerk. Daar leest een bezoeker overheen, want iedereen schrijft het.",
+          "Neem een hovenier die net voor zichzelf is begonnen. Op zijn homepage staat een foto van een gazon uit een fotobank en de zin \"Uw tuin, onze passie\". Een huiseigenaar in zijn regio zoekt iemand voor een nieuwe border en een stuk bestrating. Ze wil drie dingen weten: doet hij dit soort klussen, wat kost dat ongeveer en wie staat er straks in haar tuin. Vindt ze dat niet, dan belt ze de hovenier met veertig reviews. Niet omdat die beter is, maar omdat ze bij hem minder hoeft te raden.",
+          "Dat is de kern. Als starter win je het niet op bewijs uit het verleden. Je wint het op duidelijkheid. Wie precies laat zien wat hij doet, wat het kost en hoe het verloopt, neemt de twijfel weg die reviews bij een ander wegnemen.",
+        ],
+      },
+      {
+        kop: "Wat er wel op moet",
+        accent: "wel",
+        alineas: [
+          "Een website voor starters hoeft niet groot te zijn. Deze zes dingen moeten er wel staan, liefst zo dat een bezoeker ze op zijn telefoon binnen een minuut vindt.",
+        ],
+        punten: [
+          {
+            titel: "Wat je doet, in de woorden van je klant",
+            tekst:
+              "Eén zin bovenaan de homepage: wat je doet, voor wie en in welke regio. \"Tuinaanleg en bestrating voor particulieren in de regio Eindhoven\" zegt meer dan elke slogan. Het helpt ook Google begrijpen waar je pagina over gaat.",
+          },
+          {
+            titel: "Een indicatie van de prijs",
+            tekst:
+              "Een prijs noemen voelt als starter spannend. Toch kost het je meer als je hem weglaat: je krijgt vragen van mensen die je later te duur vinden, terwijl mensen die wel passen niet durven te vragen. Een vanafprijs of een voorbeeld met wat erbij zit is genoeg.",
+          },
+          {
+            titel: "Wie je bent",
+            tekst:
+              "Een echte foto van jezelf, je achtergrond en waarom je begon. Bij een klein bedrijf koopt de klant de persoon. Laat die persoon dan ook zien.",
+          },
+          {
+            titel: "Hoe het verloopt na een aanvraag",
+            tekst:
+              "Drie of vier stappen: je neemt contact op, binnen welke tijd je antwoord krijgt, wat er daarna gebeurt. Dat haalt de drempel weg voor iemand die nog nooit met je heeft gewerkt.",
+          },
+          {
+            titel: "Werk dat je kunt laten zien",
+            tekst:
+              "Geen klanten betekent niet dat je niets hebt gedaan. Laat projecten uit je opleiding of eigen werk zien, of werk van een vorige werkgever als je daar toestemming voor hebt. Foto's van jezelf aan het werk zeggen meer dan een fotobank.",
+          },
+          {
+            titel: "Eén makkelijke manier om contact op te nemen",
+            tekst:
+              "Een belknop of WhatsApp-knop die op de telefoon direct zichtbaar is. Daarnaast een formulier met hooguit vier vragen. Meer velden betekent meestal minder aanvragen.",
+          },
+        ],
+        daarna: [
+          "Hoe je vertrouwen opbouwt zodra je wel klanten hebt, lees je in het artikel over [vertrouwen wekken op een zakelijke website](/kennisbank/vertrouwen-wekken-zakelijke-website).",
+        ],
+      },
+      {
+        kop: "Wat er wettelijk op moet",
+        accent: "wettelijk",
+        alineas: [
+          "Naast wat een klant wil weten, zijn er gegevens die volgens Ondernemersplein van de Rijksoverheid op elke zakelijke website horen. Altijd: de naam waarmee je bij KVK staat ingeschreven, je bezoekadres (tenzij je dat in het Handelsregister hebt laten afschermen), een e-mailadres en een telefoonnummer.",
+          "Verkoop je producten of diensten via de site zelf, dan noem je ook je KVK-nummer en btw-nummer. Heb je algemene voorwaarden, dan moeten die makkelijk te vinden zijn. Vraag je via een formulier om een naam of e-mailadres, dan verzamel je persoonsgegevens. Daar hoort een vindbare privacyverklaring bij. Voor cookies is in veel gevallen toestemming van de bezoeker nodig.",
+          "Dit is een samenvatting, geen juridisch advies. Lees bij twijfel de pagina over een zakelijke website op Ondernemersplein of vraag het een jurist.",
+        ],
+      },
+      {
+        kop: "Wat je kunt laten liggen",
+        accent: "laten liggen",
+        alineas: [
+          "Veel starters bouwen een site alsof ze al tien jaar bestaan. Een nieuwspagina zonder nieuws, een blog met één bericht, een teampagina met één persoon en tien dienstpagina's voor diensten die je nog nauwelijks verkoopt. Een lege pagina zegt een bezoeker vooral dat er weinig gebeurt.",
+          "Begin klein en bouw uit wat werkt. Merk je dat één dienst het meest wordt gevraagd, geef die dan een eigen pagina met alles wat een klant wil weten. Dat helpt ook je vindbaarheid, want Google laat liever een pagina zien die één vraag goed beantwoordt. Hoe dat precies werkt lees je in [wat is SEO](/kennisbank/wat-is-seo).",
+        ],
+      },
+      {
+        kop: "Hoe MegaOnline dit aanpakt",
+        accent: "aanpakt",
+        alineas: [
+          "Voor starters met een overzichtelijk aanbod bouwt MegaOnline een [website voor starters](/diensten/starter-website): compact, tot ongeveer vijf pagina's, wel ontworpen en gebouwd op maat. Die begint vanaf €1.500, omdat een kleinere site minder uren vraagt. De prijs hangt af van het aantal pagina's en wat je zelf aanlevert.",
+          "Wil je vanaf het begin sturen op meer aanvragen, of heb je een aanbod dat meer uitleg nodig heeft, dan past een [conversiegerichte website](/diensten/conversie-website) beter. Daarin zit ook het onderzoek naar je doelgroep en de structuur van de site vóór de bouw.",
+        ],
+      },
+    ],
+    doen: [
+      "Schrijf in één zin op wat je doet, voor wie en in welke regio. Zet die zin bovenaan je homepage.",
+      "Laat je site op een telefoon zien aan iemand uit je doelgroep. Vraag na tien seconden wat die persoon weet.",
+      "Zet bij je belangrijkste dienst een vanafprijs of een voorbeeldprijs met wat erbij zit.",
+      "Vervang foto's uit een fotobank door een foto van jezelf aan het werk.",
+      "Vraag je eerste drie klanten om een review en zet die op de pagina waar bezoekers beslissen.",
+    ],
+    faq: [
+      {
+        q: "Hoeveel pagina's heeft een website voor starters nodig?",
+        a: "Vaak vier of vijf: een homepage, een pagina over je diensten, een pagina over jezelf, contact en eventueel een pagina met werkwijze of prijzen. Meer pagina's helpen pas als er echt iets op staat dat een bezoeker zoekt.",
+      },
+      {
+        q: "Kun je als starter beter zelf een website maken?",
+        a: "Met een websitebouwer kan dat, zeker om te beginnen. Reken wel de uren mee en kijk of de site de vragen van je klant beantwoordt. Wie je kunt inschakelen als je het niet zelf doet, lees je in [freelance webdesigner of webbureau](/kennisbank/freelance-webdesigner-of-webbureau).",
+      },
+      {
+        q: "Moet je KVK-nummer op je website staan?",
+        a: "Volgens Ondernemersplein noem je je KVK-nummer en btw-nummer altijd als je producten of diensten via de website verkoopt. Je naam zoals ingeschreven bij KVK, je bezoekadres, e-mailadres en telefoonnummer horen er altijd op. Bij twijfel vraag je het een jurist.",
+      },
+      {
+        q: "Wat kost een website voor een starter?",
+        a: "Dat hangt af van het aantal pagina's, het ontwerp en wat je zelf aanlevert aan teksten en foto's. Een Starter Website van MegaOnline begint vanaf €1.500 voor een compacte site op maat van ongeveer vijf pagina's.",
+      },
+      {
+        q: "Wanneer is een kleine website niet meer genoeg?",
+        a: "Als je meer diensten gaat aanbieden die elk een eigen uitleg nodig hebben, of als je wilt sturen op meer aanvragen. Dan loont het om de site uit te breiden met pagina's per dienst en een duidelijke route naar de aanvraag.",
+      },
+    ],
+    links: [
+      {
+        to: "/diensten/starter-website",
+        label: "Website laten maken voor starters",
+        tekst: "Een compacte maatwerksite tot ongeveer vijf pagina's, met vooraf een duidelijke prijs.",
+      },
+      {
+        to: "/kennisbank/vertrouwen-wekken-zakelijke-website",
+        label: "Vertrouwen wekken op je website",
+        tekst: "Wat een bezoeker moet zien voordat hij een aanvraag durft te doen.",
+      },
+      {
+        to: "/kennisbank/freelance-webdesigner-of-webbureau",
+        label: "Freelance webdesigner of webbureau",
+        tekst: "Wie past bij jouw bedrijf en waar je op let bij het kiezen.",
+      },
+    ],
+    metaTitle: "Wat moet er op een website voor starters? | MegaOnline",
+    metaDescription:
+      "Als starter heb je nog geen reviews. Wat moet er dan op je website staan, wat is wettelijk verplicht en wat kun je gerust laten liggen?",
+  },
 ];
 
 /**
