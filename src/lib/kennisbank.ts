@@ -3772,6 +3772,166 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Als starter heb je nog geen reviews. Wat moet er dan op je website staan, wat is wettelijk verplicht en wat kun je gerust laten liggen?",
   },
+  {
+    slug: "cookiebanner-verplicht",
+    naam: "Cookiebanner: verplicht of niet",
+    vraag: "Is een cookiebanner verplicht en hoe stel je hem goed in?",
+    pijler: "Techniek",
+    icoon: "sliders",
+    branche: "Algemeen",
+    teaser:
+      "Niet elke website heeft een cookiebanner nodig. En veel sites die er wel een hebben, plaatsen de cookies al voordat iemand iets kiest.",
+    antwoord:
+      "Een cookiebanner is verplicht zodra je website cookies plaatst die bezoekers volgen, zoals cookies voor advertenties. Gebruik je alleen cookies die nodig zijn om de site te laten werken, dan heb je geen toestemming nodig maar moet je wel vertellen dat je ze plaatst.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-18",
+    gewijzigd: "2026-12-18",
+    cta: "scan",
+    eindKop: "Wil je zien waar het op jouw website weglekt?",
+    eindLead:
+      "Een banner die de belknop bedekt is één voorbeeld. Beantwoord vier korte vragen. MegaOnline kijkt persoonlijk naar je website en laat zien wat er tussen een bezoeker en zijn aanvraag in staat.",
+    secties: [
+      {
+        kop: "Welke cookies toestemming vragen",
+        accent: "toestemming",
+        alineas: [
+          "Een cookie is een klein bestand dat je website op het apparaat van een bezoeker zet. Wat telt is niet of je cookies gebruikt, maar wat ze doen. De regels hieronder komen van Ondernemersplein van de Rijksoverheid en de Autoriteit Consument & Markt (ACM). Ze maken onderscheid tussen drie soorten.",
+        ],
+        punten: [
+          {
+            titel: "Functionele cookies: geen toestemming",
+            tekst:
+              "Deze zijn nodig om de site te laten werken. Denk aan een winkelwagen die onthoudt wat erin zit of een inlog die blijft staan. Je mag ze plaatsen zonder iets te vragen, zolang je vertelt dat je het doet.",
+          },
+          {
+            titel: "Analytische cookies: hangt ervan af",
+            tekst:
+              "Hiermee meet je hoe bezoekers je site gebruiken. Hebben ze weinig gevolgen voor de privacy van je bezoekers, dan mag het zonder toestemming. Je moet het dan nog steeds melden. Zijn ze wel privacygevoelig, dan is toestemming verplicht.",
+          },
+          {
+            titel: "Trackingcookies: altijd toestemming",
+            tekst:
+              "Deze volgen wat iemand doet, vaak over meerdere websites heen, bijvoorbeeld om advertenties te tonen. Ze mogen pas geplaatst worden nadat een bezoeker ja heeft gezegd.",
+          },
+        ],
+        daarna: [
+          "Let op wat anderen op jouw site plaatsen. Een ingesloten video of een advertentiepixel kan cookies zetten waar je nooit bewust voor hebt gekozen. Ook dan is het jouw website en dus jouw vraag aan de bezoeker.",
+        ],
+      },
+      {
+        kop: "Een voorbeeld: de banner die niets tegenhoudt",
+        accent: "niets tegenhoudt",
+        alineas: [
+          "Neem een verhuurder van aanhangers met een WordPress-site. Een paar jaar geleden liet hij een advertentiecampagne draaien. Daarvoor kwam er een pixel op de site: een stukje code dat bijhoudt wie er langskomt. Later installeerde iemand een plugin voor de cookiemelding. Onderaan het scherm staat nu keurig een balk met een knop Akkoord.",
+          "Alleen zijn die twee nooit aan elkaar gekoppeld. De pixel laadt zodra de pagina opent, ook als een bezoeker niets aanklikt of weigert. De campagne is al lang gestopt. De eigenaar denkt dat hij het geregeld heeft, want hij ziet een banner.",
+          "Dat is het verschil waar het om gaat. De balk is alleen de vraag. Het werk zit erachter: de code die moet wachten tot er een antwoord is. Een plugin doet dat niet altijd vanzelf voor alles wat er ooit op je site is gezet. Er komt geen foutmelding als het misgaat. Iemand moet het controleren, net als [updates en back-ups](/kennisbank/wordpress-onderhoud).",
+        ],
+      },
+      {
+        kop: "Hoe je een cookiebanner goed instelt",
+        accent: "goed instelt",
+        alineas: [
+          "Ondernemersplein beschrijft waar toestemming aan moet voldoen. Vertaald naar wat je op je eigen site moet zien, komt het hierop neer.",
+        ],
+        punten: [
+          {
+            titel: "Eerst vragen, dan plaatsen",
+            tekst:
+              "Zolang een bezoeker niets heeft gekozen, staan alleen de cookies aan waar geen toestemming voor nodig is. Doorscrollen of verder klikken telt niet als ja.",
+          },
+          {
+            titel: "Weigeren is net zo makkelijk",
+            tekst:
+              "Er moet een duidelijke keuze zijn tussen toestaan en weigeren. Zet beide knoppen naast elkaar op het eerste scherm en maak ze even goed leesbaar. Een grijs linkje naast een felle knop stuurt de bezoeker een kant op.",
+          },
+          {
+            titel: "Niets staat vooraf aan",
+            tekst:
+              "Vinkjes of schuifjes voor statistieken en marketing staan uit. De bezoeker zet ze zelf aan.",
+          },
+          {
+            titel: "Duidelijk waarvoor",
+            tekst:
+              "Vertel welke gegevens je verzamelt, waarom, hoe lang je ze bewaart en met wie je ze deelt. Kort in de banner en uitgebreider in je privacyverklaring. Hoe dat eruit kan zien, lees je in de [privacyverklaring van MegaOnline](/privacyverklaring).",
+          },
+          {
+            titel: "De site blijft bruikbaar na een nee",
+            tekst:
+              "Wie weigert, moet je site gewoon kunnen gebruiken. Intrekken moet net zo makkelijk zijn als toestemming geven. Een vaste link Cookie-instellingen onderaan elke pagina is daar een praktische manier voor. Je moet ook kunnen aantonen dat iemand toestemming gaf.",
+          },
+        ],
+        daarna: [
+          "De Autoriteit Persoonsgegevens controleert of cookiebanners aan de regels voldoen. Dit artikel is een samenvatting, geen juridisch advies. Twijfel je over jouw situatie, bijvoorbeeld omdat je met gezondheidsgegevens werkt, leg het dan voor aan een jurist.",
+        ],
+      },
+      {
+        kop: "De beste banner is soms geen banner",
+        accent: "geen banner",
+        alineas: [
+          "Veel eigenaren beginnen bij de vraag welke plugin ze nodig hebben. Een betere eerste vraag is: wat staat er op je site en gebruik je het nog? Een pixel van een oude campagne, een chatvenster dat niemand beantwoordt of een meting waar niemand naar kijkt, kost je een vraag aan elke bezoeker en levert niets op.",
+          "Haal je weg wat je niet gebruikt, dan blijft er soms niets over waar toestemming voor nodig is. Dan is een melding in je privacyverklaring genoeg. Blijft er wel iets over, dan is de banner korter en weet je waarom je hem toont.",
+        ],
+      },
+      {
+        kop: "Wat dit betekent voor je aanvragen",
+        accent: "aanvragen",
+        alineas: [
+          "De cookiebanner is vaak het eerste wat een bezoeker van je ziet. Op een telefoon kan hij het halve scherm vullen. Staat hij precies over je belknop of je aanvraagformulier, dan moet iemand eerst iets wegklikken voordat hij contact kan opnemen. Een compacte balk met twee duidelijke knoppen haalt die drempel weg.",
+          "Houd er ook rekening mee dat je statistieken lager uitvallen als je om toestemming vraagt. Wie weigert, wordt niet gemeten. Dat betekent niet dat je minder bezoekers hebt. Tel daarom altijd ook de aanvragen zelf: de mails, de telefoontjes en de berichten die echt binnenkomen.",
+          "Controleer bij elke nieuwe plugin, video of campagne of de banner nog klopt. Laat je de techniek liever aan een ander over, dan hoort die controle bij het [onderhoud en de cookiebanner van je WordPress-site](/diensten/wordpress-optimalisatie).",
+        ],
+      },
+    ],
+    doen: [
+      "Open je site in een privévenster, klik niets aan en bekijk via het icoon naast het webadres welke cookies er al staan.",
+      "Maak een lijst van alles wat van een ander komt: video's, kaarten, chat, pixels en statistieken. Streep weg wat je niet meer gebruikt.",
+      "Klik in je eigen banner op weigeren en test of je formulier, belknop en WhatsApp-knop nog werken.",
+      "Bekijk de banner op je telefoon en kijk of hij je belangrijkste knop bedekt.",
+      "Zoek op je site hoe je een eerder gegeven toestemming weer intrekt. Lukt dat niet binnen een paar tikken, zet dan een vaste link onderaan elke pagina.",
+    ],
+    faq: [
+      {
+        q: "Heb je een cookiebanner nodig als je alleen functionele cookies gebruikt?",
+        a: "Nee, voor functionele cookies is geen toestemming nodig. Je moet bezoekers wel vertellen dat je ze plaatst, bijvoorbeeld in je privacyverklaring.",
+      },
+      {
+        q: "Heb je toestemming nodig voor Google Analytics?",
+        a: "Dat hangt af van de instellingen en van wat je met de gegevens doet. Alleen analytische cookies met weinig gevolgen voor de privacy mogen zonder toestemming. Koppel je de meting aan advertenties, dan ga je verder dan dat. Wil je geen discussie, vraag dan toestemming en laat de meting pas daarna starten. Bij twijfel kan een jurist je situatie beoordelen.",
+      },
+      {
+        q: "Mag je bezoekers weigeren die geen cookies accepteren?",
+        a: "Nee. Volgens Ondernemersplein is toestemming niet geldig als je site onbereikbaar of onbruikbaar wordt voor wie weigert. Dat heet een cookiewall.",
+      },
+      {
+        q: "Zit er standaard een cookiebanner in WordPress?",
+        a: "Reken er niet op dat WordPress dit voor je regelt. Meestal wordt een banner met een aparte plugin toegevoegd. Belangrijker dan welke plugin je kiest, is of die de andere code op je site echt tegenhoudt tot een bezoeker heeft gekozen.",
+      },
+      {
+        q: "Is een cookiebanner hetzelfde als een privacyverklaring?",
+        a: "Nee. De banner vraagt om een keuze op het moment dat iemand binnenkomt. De privacyverklaring legt uit welke gegevens je verzamelt, waarom en hoe lang je ze bewaart. Die heb je ook nodig als je alleen een contactformulier hebt.",
+      },
+    ],
+    links: [
+      {
+        to: "/diensten/wordpress-optimalisatie",
+        label: "WordPress onderhoud en optimalisatie",
+        tekst: "Een snelle, veilige WordPress-site waarvan iemand bijhoudt of alles nog goed staat.",
+      },
+      {
+        to: "/kennisbank/wordpress-onderhoud",
+        label: "Wat houdt WordPress-onderhoud in",
+        tekst: "Wat er misgaat als niemand kijkt en wat je zelf kunt doen.",
+      },
+      {
+        to: "/kennisbank/wat-moet-er-op-een-website-voor-starters",
+        label: "Wat er verder op je website moet",
+        tekst: "Welke gegevens wettelijk op een zakelijke website horen en wat een klant wil weten.",
+      },
+    ],
+    metaTitle: "Is een cookiebanner verplicht op je site? | MegaOnline",
+    metaDescription:
+      "Wanneer is een cookiebanner verplicht, welke cookies vragen toestemming en waarom houdt een banner soms niets tegen? Met vijf controles voor je eigen site.",
+  },
 ];
 
 /**
