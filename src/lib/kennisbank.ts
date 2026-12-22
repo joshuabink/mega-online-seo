@@ -3932,6 +3932,146 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Wanneer is een cookiebanner verplicht, welke cookies vragen toestemming en waarom houdt een banner soms niets tegen? Met vijf controles voor je eigen site.",
   },
+  {
+    slug: "vrijwilligers-werven-via-website",
+    naam: "Vrijwilligers werven",
+    vraag: "Hoe werf je vrijwilligers via je website?",
+    pijler: "Branche",
+    icoon: "hand-heart",
+    branche: "Non-profits",
+    teaser:
+      "Een oproep aan iedereen spreekt niemand aan. Wie een vrijwilligersplek beschrijft als een vacature, krijgt mensen die zichzelf erin herkennen.",
+    antwoord:
+      "Door een vrijwilligersplek te beschrijven als een vacature: één concrete taak, hoeveel tijd het kost en wat iemand ervoor terugkrijgt. Daarna een aanmelding die in een minuut klaar is en een snelle reactie, want wie zich aanmeldt en niets hoort, haakt alsnog af.",
+    leestijd: "5 minuten",
+    gepubliceerd: "2026-12-22",
+    gewijzigd: "2026-12-22",
+    cta: "scan",
+    eindKop: "Wil je zien waar aanmeldingen op jouw site weglekken?",
+    eindLead:
+      "Beantwoord een paar korte vragen. MegaOnline kijkt persoonlijk naar je website en laat zien waar vrijwilligers en donateurs afhaken voordat ze zich melden. Wil je eerst meer weten over de opzet, lees dan wat er bij een [website voor stichtingen en verenigingen](/branches/non-profits) komt kijken.",
+    secties: [
+      {
+        kop: "Waarom een oproep aan iedereen niemand aanspreekt",
+        accent: "niemand aanspreekt",
+        alineas: [
+          "Op bijna elke site van een stichting of vereniging staat een pagina die zo begint: vrijwilligers gezocht, iedereen is welkom, neem contact op. Dat is goed bedoeld. Alleen voelt niemand zich persoonlijk aangesproken door een oproep aan iedereen.",
+          "Iemand die overweegt vrijwilliger te worden, heeft een paar vragen die hij niet hardop stelt. Wat moet hij dan precies doen? Hoeveel tijd kost het? Kan hij het wel? En komt hij er nog vanaf als het niet bevalt?",
+          "Staan die antwoorden niet op de pagina, dan moet hij bellen of mailen om ze te krijgen. Voor iemand die nog twijfelt is dat een drempel. Hij klikt weg en neemt zich voor het later te doen. Later komt meestal niet. Jij merkt nooit dat hij er was.",
+        ],
+      },
+      {
+        kop: "Een vrijwilligersplek is een vacature",
+        accent: "een vacature",
+        alineas: [
+          "Een bedrijf weet dat een vacature zonder taakomschrijving weinig sollicitaties oplevert. Voor vrijwilligers geldt hetzelfde. Het verschil is dat de beloning geen salaris is. Daarom moet de rest van de tekst juist meer uitleggen, niet minder.",
+          "Een goede vrijwilligersvacature beantwoordt vier vragen.",
+        ],
+        punten: [
+          {
+            titel: "Wat je doet",
+            tekst:
+              "Eén taak per vacature, in gewone woorden. Op zaterdagochtend pakketten klaarzetten zegt meer dan logistieke ondersteuning.",
+          },
+          {
+            titel: "Hoeveel tijd het kost",
+            tekst:
+              "Een dagdeel per week, één avond per maand of alleen in de zomer. Wie weet waar hij aan begint, durft eerder ja te zeggen.",
+          },
+          {
+            titel: "Wat je ervoor terugkrijgt",
+            tekst:
+              "Begeleiding, een vaste groep, ervaring voor je cv of een vrijwilligersvergoeding als die er is. Dit is de plek waar je het salaris vervangt.",
+          },
+          {
+            titel: "Wat je moet kunnen of hebben",
+            tekst:
+              "Niets bijzonders, een rijbewijs of een verklaring omtrent het gedrag. Noem het vooraf, dan valt niemand halverwege af.",
+          },
+        ],
+        daarna: [
+          "Zet elke vacature op een eigen pagina met een eigen titel. Dan kan iemand die zoekt op vrijwilligerswerk in zijn eigen plaats precies die pagina vinden. Wat er verder op een goede vacaturepagina hoort, staat in het artikel over [wat er op een werken-bij pagina staat](/kennisbank/wat-moet-er-op-een-werken-bij-pagina). Voor vrijwilligers werkt het grotendeels hetzelfde.",
+        ],
+      },
+      {
+        kop: "Een voorbeeld uit de praktijk",
+        accent: "uit de praktijk",
+        alineas: [
+          "Neem een voedselbank in een middelgrote stad. Op de site staat onder het kopje doe mee één alinea: er is altijd behoefte aan helpende handen, mail naar het algemene adres. Daaronder staat een foto van de kerstactie van vorig jaar.",
+          "Een gepensioneerde buurman die op dinsdag tijd heeft, leest het en weet niet of er op dinsdag iets te doen is. Een student die een paar maanden wil helpen, vraagt zich af of dat niet te kort is. Allebei zouden ze geschikt zijn. Allebei mailen ze niet.",
+          "Wat werkt: drie vacatures in plaats van één oproep. Chauffeur op dinsdagochtend. Inpakker op zaterdag. Iemand die een paar uur per maand de berichten op sociale media bijhoudt. Elk met de tijd, de begeleiding en een knop om je aan te melden. De oproep is daarmee niet groter geworden. Hij is kleiner en preciezer. Daardoor herkent iemand er zichzelf in.",
+        ],
+      },
+      {
+        kop: "Aanmelden moet kleiner dan je denkt",
+        accent: "kleiner dan je denkt",
+        alineas: [
+          "Veel organisaties vragen bij de aanmelding al alles wat ze later nodig hebben: adres, geboortedatum, beschikbaarheid per dagdeel, motivatie en ervaring. Dat voelt zorgvuldig. Voor iemand die nog twijfelt voelt het als solliciteren. Dan stelt hij het uit.",
+          "Vraag in de eerste stap alleen wat nodig is om contact op te nemen: naam, telefoonnummer of e-mailadres en voor welke vacature iemand belangstelling heeft. De rest bespreek je in een kennismakingsgesprek. Hetzelfde principe staat uitgewerkt in het artikel over [vragen in een offerteformulier](/kennisbank/offerteformulier-website): vraag eerst weinig en de rest zodra er contact is.",
+          "Zet naast het formulier ook een telefoonnummer of een WhatsApp-knop. Niet iedereen vult graag een formulier in. Sommige mensen bellen liever even, zeker als ze eerst willen horen of het bij ze past.",
+        ],
+      },
+      {
+        kop: "Wat er na de aanmelding gebeurt, telt net zo zwaar",
+        accent: "telt net zo zwaar",
+        alineas: [
+          "Veel aanmeldingen gaan niet verloren op de website, maar erna. Het formulier komt binnen in een algemene mailbox die een bestuurslid eens per week leest. Twee weken later belt iemand terug. Inmiddels heeft de aanmelder zich ergens anders gemeld of is het enthousiasme weg.",
+          "Leg daarom vast wie een aanmelding opvolgt en binnen welke termijn. Laat het formulier naar die persoon gaan, niet naar het algemene adres. Zet op de bedankpagina wat er nu gebeurt: wie er contact opneemt en wanneer. Dat kost niets en haalt de onzekerheid weg.",
+          "Tel daarna wat het oplevert. Niet hoeveel mensen de vrijwilligerspagina bekijken, maar hoeveel aanmeldingen er binnenkomen en hoeveel van die mensen na een paar maanden nog meedoen. Dat zijn de getallen die zeggen of de pagina werkt.",
+          "Vrijwilligers zijn maar één van de groepen die op je site komen. Hoe een site eruitziet die donateurs, vrijwilligers en hulpvragers elk een eigen route geeft, lees je in [hoe een goede website voor een non-profit eruitziet](/kennisbank/goede-website-voor-non-profit). Wat MegaOnline bij een [website voor non-profit organisaties](/branches/non-profits) inricht, staat op de branchepagina.",
+        ],
+      },
+    ],
+    doen: [
+      "Lees je vrijwilligerspagina alsof je de organisatie niet kent en schrijf op welke vragen onbeantwoord blijven.",
+      "Splits je algemene oproep in losse vacatures, met per vacature één taak en de tijd die het kost.",
+      "Meld je op je telefoon zelf aan via je site en tel de velden. Schrap alles wat kan wachten tot het eerste gesprek.",
+      "Spreek af wie aanmeldingen opvolgt en binnen hoeveel dagen. Laat het formulier rechtstreeks naar die persoon gaan.",
+      "Zet op de bedankpagina wie er contact opneemt en wanneer.",
+    ],
+    faq: [
+      {
+        q: "Waar vind je vrijwilligers naast je eigen website?",
+        a: "Bij de vrijwilligerscentrale of het vrijwilligersplatform in je gemeente, via je eigen leden en donateurs en door mensen persoonlijk te vragen. Persoonlijk vragen werkt vaak het best. De website is de plek waar iemand daarna nagaat of het iets voor hem is.",
+      },
+      {
+        q: "Mag je vrijwilligers een vergoeding geven?",
+        a: "Ja. Een vrijwilliger kan een vergoeding van gemaakte onkosten krijgen of een vaste vrijwilligersvergoeding. Voor die vaste vergoeding gelden maximumbedragen. Kijk voor de actuele regels op de site van de Belastingdienst.",
+      },
+      {
+        q: "Heb je een VOG nodig voor vrijwilligers?",
+        a: "Dat hangt af van het werk. Bij werk met kinderen, ouderen of andere kwetsbare mensen vragen veel organisaties er een. Organisaties die met kwetsbare groepen werken, kunnen onder voorwaarden gratis een VOG voor hun vrijwilligers aanvragen. Noem het in de vacature, dan weet iemand het vooraf.",
+      },
+      {
+        q: "Hoe lang moet een vrijwilligersvacature zijn?",
+        a: "Zo lang als nodig om vier vragen te beantwoorden: wat je doet, hoeveel tijd het kost, wat je terugkrijgt en wat je moet kunnen. Vaak zijn dat een paar korte alinea's.",
+      },
+      {
+        q: "Kun je vrijwilligers werven via social media?",
+        a: "Ja. Ook daar werkt een concrete taak om dezelfde reden beter dan een algemene oproep. Link in het bericht naar de vacaturepagina zelf, niet naar de homepage, zodat iemand meteen leest wat hij wil weten.",
+      },
+    ],
+    links: [
+      {
+        to: "/branches/non-profits",
+        label: "Website voor non-profit organisaties",
+        tekst: "Doneerroute, aanmeldformulieren en een site die vrijwilligers zelf bijhouden.",
+      },
+      {
+        to: "/kennisbank/goede-website-voor-non-profit",
+        label: "Een goede website voor een non-profit",
+        tekst: "Eén duidelijke route voor donateurs, vrijwilligers en hulpvragers.",
+      },
+      {
+        to: "/kennisbank/offerteformulier-website",
+        label: "Welke vragen stel je in een formulier",
+        tekst: "Waarom een kort formulier meer aanmeldingen oplevert dan een volledig formulier.",
+      },
+    ],
+    metaTitle: "Vrijwilligers werven via je website | MegaOnline",
+    metaDescription:
+      "Een oproep aan iedereen spreekt niemand aan. Zo beschrijf je een vrijwilligersplek als vacature, houd je de aanmelding klein en volg je snel op.",
+  },
 ];
 
 /**
