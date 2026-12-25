@@ -4072,6 +4072,172 @@ export const ARTIKELEN: Artikel[] = [
     metaDescription:
       "Een oproep aan iedereen spreekt niemand aan. Zo beschrijf je een vrijwilligersplek als vacature, houd je de aanmelding klein en volg je snel op.",
   },
+  {
+    slug: "website-statistieken",
+    naam: "Website statistieken",
+    vraag: "Hoe zie je wat bezoekers op je website doen?",
+    pijler: "Techniek",
+    icoon: "bar-chart-3",
+    branche: "Algemeen",
+    teaser:
+      "Bezoekersaantallen zeggen weinig. Wat je wilt zien is wie belt, appt of een formulier verstuurt. Die cijfers staan zelden vanzelf aan.",
+    antwoord:
+      "Wat bezoekers op je website doen zie je in bezoekersstatistieken zoals Google Analytics, hoe ze je in Google vinden zie je in Google Search Console. Maar de cijfers die er echt toe doen, zoals een klik op je belknop, een WhatsApp-bericht of een verstuurd formulier, verschijnen pas als iemand die meting bewust heeft ingesteld.",
+    leestijd: "6 minuten",
+    gepubliceerd: "2026-12-25",
+    gewijzigd: "2026-12-25",
+    cta: "scan",
+    eindKop: "Wil je zien waar het op jouw website weglekt?",
+    eindLead:
+      "Meten laat zien waar bezoekers afhaken. Beantwoord vier korte vragen. MegaOnline kijkt persoonlijk naar je website en laat zien wat er tussen een bezoeker en zijn aanvraag in staat.",
+    secties: [
+      {
+        kop: "Twee soorten cijfers: vóór en na de klik",
+        accent: "vóór en na de klik",
+        alineas: [
+          "De meeste ondernemers met een WordPress-site hebben ergens een meting draaien. Vaak heeft de bouwer die ooit aangezet en kijkt niemand er nog naar. Het helpt om eerst te weten dat er twee soorten cijfers bestaan, die elk een andere vraag beantwoorden.",
+        ],
+        punten: [
+          {
+            titel: "Google Search Console: vóór de klik",
+            tekst:
+              "Dit is een gratis dienst van Google die laat zien hoe je website in de zoekresultaten verschijnt. Je ziet op welke zoekopdrachten je pagina's getoond worden, hoe vaak dat gebeurt, hoe vaak iemand doorklikt en op welke positie je gemiddeld staat. Het gaat alleen over Google Zoeken en alleen over de gewone resultaten, niet over advertenties.",
+          },
+          {
+            titel: "Bezoekersstatistieken: na de klik",
+            tekst:
+              "Een meetprogramma zoals Google Analytics, of de statistieken van je hosting, laat zien wat er gebeurt zodra iemand op je site is. Via welke pagina hij binnenkwam, waar hij heen ging en waar hij vertrok. Dat geldt voor iedereen, of hij nu uit Google, een advertentie of een social post komt.",
+          },
+        ],
+        daarna: [
+          "De cijfers van die twee verschillen bijna altijd. Dat is geen fout. Google legt zelf uit dat ze anders tellen: Search Console verzamelt altijd gegevens, een meetprogramma alleen als de code op de pagina laadt. Gebruik ze daarom naast elkaar, niet als controle op elkaar. Search Console vertelt je of je gevonden wordt. Je statistieken vertellen je of die bezoekers iets doen. Hoe je dat eerste verbetert, lees je in [hoe je WordPress-website gevonden wordt in Google](/kennisbank/wordpress-seo).",
+        ],
+      },
+      {
+        kop: "Wat je statistieken niet vanzelf zien",
+        accent: "niet vanzelf",
+        alineas: [
+          "Een standaard meting telt bezoekers, pagina's en tijd. Precies de dingen waar een ondernemer het minst aan heeft. De handelingen die een aanvraag worden, ontbreken vaak tot iemand ze apart instelt.",
+        ],
+        punten: [
+          {
+            titel: "Een tik op de belknop",
+            tekst:
+              "Op een telefoon is bellen vaak de snelste route naar een klant. Zonder aparte meting zie je alleen dat iemand op de contactpagina was, niet dat hij belde.",
+          },
+          {
+            titel: "Een klik op WhatsApp",
+            tekst:
+              "De knop opent een ander programma. Voor je statistieken lijkt het alsof de bezoeker gewoon vertrok.",
+          },
+          {
+            titel: "Een verstuurd formulier",
+            tekst:
+              "Een bezoek aan de pagina met het formulier is iets anders dan een formulier dat echt is aangekomen. Tel het moment na het versturen, bijvoorbeeld een bedankpagina. Kijk ook af en toe of de mail ook binnenkomt.",
+          },
+          {
+            titel: "Bezoekers die cookies weigeren",
+            tekst:
+              "Vraag je toestemming voor je meting, dan worden mensen die nee zeggen niet geteld. Je ziet dus altijd minder dan er werkelijk was. Meer daarover in [of een cookiebanner verplicht is](/kennisbank/cookiebanner-verplicht).",
+          },
+        ],
+      },
+      {
+        kop: "Een voorbeeld: drukte op de site, stilte in de inbox",
+        accent: "stilte in de inbox",
+        alineas: [
+          "Neem een installatiebedrijf dat warmtepompen plaatst. De eigenaar kijkt één keer per maand in zijn statistieken. Het aantal bezoekers loopt op, dus hij gaat ervan uit dat de site zijn werk doet. Toch blijft het aantal offerteaanvragen gelijk.",
+          "Zodra er wordt gemeten wat bezoekers doen, valt het op. Veel mensen openen de pagina met prijsindicaties en klikken dan op het telefoonnummer. Alleen staat dat nummer buiten kantoortijd op een voicemail die niemand terugbelt. En het offerteformulier wordt vaak geopend maar zelden verstuurd, omdat het om een bouwjaar en een energielabel vraagt die een huiseigenaar niet paraat heeft.",
+          "Geen van beide zag hij in zijn bezoekersaantallen. Die zeiden alleen dat er mensen langskwamen. Pas toen hij telde wat ze deden, wist hij waar hij moest beginnen: een terugbelverzoek buiten kantoortijd en twee velden minder in het formulier. Dat is het verschil tussen weten hoeveel mensen er binnenlopen en weten waarom ze weer weglopen. Meer plekken waar dat gebeurt staan in [waar boekingen weglekken op je website](/kennisbank/waar-boekingen-weglekken).",
+        ],
+      },
+      {
+        kop: "Begin met een vraag, niet met een dashboard",
+        accent: "een vraag",
+        alineas: [
+          "Een meetprogramma kan honderden cijfers tonen. Wie daar zonder vraag in kijkt, ziet grafieken die op en neer gaan en weet daarna niets meer dan ervoor. Zet daarom eerst op papier wat je wilt weten. Drie vragen dekken voor de meeste ondernemers bijna alles.",
+        ],
+        punten: [
+          {
+            titel: "Hoeveel aanvragen komen er via de site binnen?",
+            tekst:
+              "Tel formulieren, belklikken en WhatsApp-klikken apart. Leg ze naast wat er echt binnenkwam in je mail en op je telefoon.",
+          },
+          {
+            titel: "Via welke pagina kwamen die mensen binnen?",
+            tekst:
+              "Dan weet je welke pagina's werken en welke alleen bezoekers trekken. Een dienstpagina die veel bezoek krijgt maar nooit tot een aanvraag leidt, verdient als eerste aandacht.",
+          },
+          {
+            titel: "Waar haken ze af?",
+            tekst:
+              "Een formulier dat vaak geopend en weinig verstuurd wordt, een pagina waar mobiele bezoekers snel vertrekken. Daar zit de groeikans, niet in het totaal.",
+          },
+        ],
+        daarna: [
+          "Bij kleine aantallen zeggen percentages weinig. Komen er een paar dozijn bezoekers per week, kijk dan naar wat er gebeurt in plaats van naar procenten. Eén extra aanvraag kan het beeld al omgooien.",
+        ],
+      },
+      {
+        kop: "Wat dit betekent voor je aanvragen",
+        accent: "aanvragen",
+        alineas: [
+          "Meten is geen doel op zich. Het is de manier om te zien welke verbetering iets oplevert. Zonder telling van belklikken en formulieren kun je na een aanpassing niet zeggen of het beter ging of dat je toevallig een drukke maand had.",
+          "Controleer daarom niet alleen of er een meting draait, maar ook wat die telt. Staat de belknop erin, de WhatsApp-knop en het verstuurde formulier? Klopt het aantal ongeveer met wat je zelf binnenkrijgt? En kijkt er iemand elke maand naar met een vraag in zijn hoofd?",
+          "Wil je dat liever niet zelf bijhouden, dan hoort het instellen en lezen van je [website statistieken](/diensten/website-optimalisatie) bij doorlopende optimalisatie. Daar draait het om aanvragen, niet om bezoekers. Draait je site op WordPress, dan valt het controleren van de meetcode na updates onder [WordPress onderhoud](/diensten/wordpress-optimalisatie).",
+        ],
+      },
+    ],
+    doen: [
+      "Zoek uit of er een meting op je site draait en wie er toegang toe heeft. Vraag het je bouwer als je het niet weet.",
+      "Open Google Search Console of vraag toegang aan. Kijk op welke zoekopdrachten je getoond wordt en of daar zoekopdrachten van klanten tussen staan.",
+      "Tik op je telefoon op je eigen belknop en WhatsApp-knop en vraag na of die klik ergens geteld wordt.",
+      "Verstuur je eigen formulier en kijk of de mail aankomt en of de verzending in je statistieken verschijnt.",
+      "Schrijf één vraag op die je over je website beantwoord wilt zien en kijk volgende maand alleen naar de cijfers die daarbij horen.",
+    ],
+    faq: [
+      {
+        q: "Wat is het verschil tussen Google Analytics en Google Search Console?",
+        a: "Google Search Console laat zien hoe je website in de zoekresultaten van Google verschijnt: op welke zoekopdrachten, hoe vaak en hoe vaak er wordt doorgeklikt. Google Analytics laat zien wat bezoekers doen zodra ze op je site zijn, waar ze ook vandaan komen. Het ene gaat over vóór de klik, het andere over erna.",
+      },
+      {
+        q: "Waarom zijn de cijfers in de twee tools verschillend?",
+        a: "Ze tellen op een andere manier. Search Console telt klikken vanuit de zoekresultaten van Google. Een meetprogramma telt alleen bezoeken waarbij de meetcode laadt. Daardoor mist het bijvoorbeeld bezoekers die cookies weigeren. Kleine verschillen zijn normaal.",
+      },
+      {
+        q: "Kun je zien wie er op je website is geweest?",
+        a: "Nee, niet als persoon. Statistieken laten zien hoeveel bezoekers er waren, via welke route en wat ze deden, maar niet wie ze zijn. Wil je weten wie er interesse heeft, dan moet die persoon zelf contact opnemen. Daarom is een goede aanvraagroute belangrijker dan een uitgebreide meting.",
+      },
+      {
+        q: "Heb je toestemming nodig om bezoekers te meten?",
+        a: "Dat hangt af van hoe je meet. Meet je met weinig gevolgen voor de privacy, dan mag het zonder toestemming als je het wel meldt. Volg je bezoekers verder, bijvoorbeeld voor advertenties, dan is toestemming nodig. Bij twijfel kan een jurist je situatie beoordelen.",
+      },
+      {
+        q: "Hoe vaak moet je naar je statistieken kijken?",
+        a: "Eén keer per maand is voor de meeste ondernemers genoeg, als je kijkt met een vaste vraag. Dagelijks kijken levert vooral schommelingen op die niets betekenen.",
+      },
+    ],
+    links: [
+      {
+        to: "/diensten/website-optimalisatie",
+        label: "Website optimalisatie",
+        tekst: "Elke maand meten wat je site oplevert en de grootste groeikans aanpakken.",
+      },
+      {
+        to: "/kennisbank/waar-boekingen-weglekken",
+        label: "Waar boekingen weglekken",
+        tekst: "De plekken waar bezoekers afhaken voordat ze een aanvraag doen.",
+      },
+      {
+        to: "/kennisbank/cookiebanner-verplicht",
+        label: "Is een cookiebanner verplicht",
+        tekst: "Welke metingen toestemming vragen en waarom je statistieken daardoor lager uitvallen.",
+      },
+    ],
+    metaTitle: "Website statistieken: wat doen je bezoekers? | MegaOnline",
+    metaDescription:
+      "Zo zie je wat bezoekers op je website doen: het verschil tussen statistieken en Google Search Console en waarom je belklikken en formulieren apart telt.",
+  },
 ];
 
 /**
